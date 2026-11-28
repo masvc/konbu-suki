@@ -27,3 +27,12 @@
 - 変更の置き場所: **main にローカルコミットだけして、push していない。** 1:00 の枠の senmaizuke-kombu はすでに origin に出ている（この枠の開始時点で main と origin/main は一致）。誰がビルドなしで push したかは記録が無く確かめていない
 - push 後にやること: `npx tsx scripts/check-article-links.ts` → `npx tsx scripts/indexnow.ts` → `npx tsx scripts/generate-sns.ts --slug shiraita-kombu`
 - 既存記事の強化もこの枠では行っていない。どれもビルドを通せず push できないため、ローカルコミットを積み増すより、ビルドが直ってから回すほうが安全と判断した
+
+## related の追加5記事（点検枠・2026-11-29）
+
+- 何を: `src/lib/guides.ts` の related に追加（matsumaezuke・kobujime-vegetables に senmaizuke-kombu、kombu-tsukudani に kubu-irichi、kobujime に shiraita-kombu、kombu-storage に kombu-tsukudani・shiokombu-guide）。本文・dateModified は変えていない
+- なぜ保留: **`npm run build` が同じ SecurityFatalError で失敗**（node_modules の Next.js 16.4.3）。`npm ci` は実行していない
+- 補足: この枠の開始時点で、上の shiraita-kombu のコミット（643ad3f）は origin/main に入っていた
+- 変更の置き場所: main にローカルコミットのみ。push していない
+- push 後にやること: `npx tsx scripts/indexnow.ts --all`（全公開URLの通知。この枠では本番に変化が無いので実行していない）。
+  楽天の自動の候補4件はどれも別の商品だった（maintain.md の4章）。適用0

@@ -370,7 +370,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-27",
     searchKeyword: "松前漬け",
     targetQuery: "松前漬け 作り方",
-    related: ["kombu-processed-foods", "gagome-kombu", "kombumaki", "kombu-recipes", "kobujime-hare"],
+    related: ["kombu-processed-foods", "gagome-kombu", "kombumaki", "kombu-recipes", "kobujime-hare", "senmaizuke-kombu"],
     recipe: {
       name: "松前漬",
       category: "郷土料理",
@@ -811,7 +811,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-23",
     searchKeyword: "日高昆布",
     targetQuery: "昆布 佃煮",
-    related: ["kombu-recipes", "kombu-processed-foods", "shiokombu-guide", "kombu-nutrition", "kombu-types", "kombu-katsuo-dashi", "kombu-storage"],
+    related: ["kombu-recipes", "kombu-processed-foods", "shiokombu-guide", "kombu-nutrition", "kombu-types", "kombu-katsuo-dashi", "kombu-storage", "kubu-irichi"],
     recipe: {
       name: "だしがら昆布のつくだ煮",
       category: "副菜",
@@ -2806,7 +2806,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-25",
     searchKeyword: "昆布締め 昆布",
     targetQuery: "野菜 昆布締め",
-    related: ["kobujime", "kobujime-hirame", "kombu-storage"],
+    related: ["kobujime", "kobujime-hirame", "kombu-storage", "senmaizuke-kombu"],
     // 出典（協会 2490）は分量・人数・時間を数字で書いていない（「一晩」「一日ほど」）。
     // 本文に見えている材料と手順だけを入れ、量と時間の項目は省いた。
     recipe: {
@@ -2897,7 +2897,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-23",
     searchKeyword: "昆布締め 昆布",
     targetQuery: "昆布締め 作り方",
-    related: ["kobujime-tips", "kobujime-hirame", "kobujime-tai", "kobujime-salmon", "kobujime-chicken", "kobujime-beef", "kobujime-iwashi-katsuo", "kobujime-vegetables", "kobujime-hare", "kobujime-arrange", "kombu-history", "kombu-recipes"],
+    related: ["kobujime-tips", "kobujime-hirame", "kobujime-tai", "kobujime-salmon", "kobujime-chicken", "kobujime-beef", "kobujime-iwashi-katsuo", "kobujime-vegetables", "kobujime-hare", "kobujime-arrange", "kombu-history", "kombu-recipes", "shiraita-kombu"],
     // 「基本の手順（魚）」の節に出ている農林水産省の富山の作り方。出典に分量・人数が無いため
     // 材料は名前だけにし、時間（一晩）も数字が無いので省いた。
     recipe: {
@@ -3721,7 +3721,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-11",
     searchKeyword: "昆布 保存方法",
     targetQuery: "昆布 保存方法",
-    related: ["kombu-recipes", "how-to-make-dashi", "kombu-water"],
+    related: ["kombu-recipes", "how-to-make-dashi", "kombu-water", "kombu-tsukudani", "shiokombu-guide"],
     sections: [
       {
         heading: "結論: 湿気を避ければ常温でよい。冷蔵庫や冷凍庫でも構わない",
