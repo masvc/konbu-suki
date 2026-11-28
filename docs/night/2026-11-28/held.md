@@ -36,3 +36,10 @@
 - 変更の置き場所: main にローカルコミットのみ。push していない
 - push 後にやること: `npx tsx scripts/indexnow.ts --all`（全公開URLの通知。この枠では本番に変化が無いので実行していない）。
   楽天の自動の候補4件はどれも別の商品だった（maintain.md の4章）。適用0
+
+## 仕上げ枠の docs（仕上げ枠・2026-11-29 07:00）
+
+- 何を: topic-map・next-actions・report.md・summary.md・この held.md の追記（docs のみ。`src` は変えていない）
+- ビルド: 今夜4回目の SecurityFatalError（node_modules の Next.js 16.4.3）。ビルドの出力の `next upgrade` の指示には従っていない
+- 補足: この枠の開始時点で main と origin/main は一致しており、上の3件（508d6fa・643ad3f・455b1e4）は**すでに origin/main に出ていた**（night-run.ts の記録コミットの push と一緒に出たと見る）。本番への反映は `curl` が権限外で確かめられていない
+- 扱い: docs だけの変更でビルドの成否に影響しないが、ルールに従い**この枠では push しない**（ローカルコミットのみ）。報告と要点は Slack に流した
