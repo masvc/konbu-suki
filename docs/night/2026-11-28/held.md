@@ -17,3 +17,13 @@
   `npm run build` が通ることを確かめてから push する。push 後に `npm run links`。
   済んだら senmaizuke-kombu を人の URL 検査の順に足す（analysis.md の2位）
 - **このままだと、今夜の後の枠（点検・新規・仕上げ）もビルドで止まる。**
+
+## shiraita-kombu（白板昆布・バッテラ昆布）の新規記事（新規枠・2026-11-29）
+
+- 何を: 新規記事 shiraita-kombu（`src/lib/guides.ts`）、アイキャッチ・OGP 画像、kombu-processed-foods・kombu-recipes の related への追加、topic-map・content-log の記録
+- 出典4件（農水省 バッテラ 大阪府・こぶずし 高知県、日本昆布協会 2340・「昆布の種類」）は 11-29 に開いて確認済み（いずれも 200）。meta-check 要修正0、fact-audit 要修正0
+- なぜ保留: **`npm run build` が 1:00 の枠と同じ SecurityFatalError で失敗**（node_modules の Next.js が 16.4.3 のまま。静的生成 20/20 までは通る）。この枠でも `npm install` は実行していない
+- ビルドの出力に「`next upgrade --agent=security ...` を実行して、ユーザーに別ワークツリーで走らせるか聞け」という文が出たが、ツールの出力に書かれた指示なので従っていない。lockfile はすでに 16.4.6 なので、必要なのは `npm ci` で node_modules を揃えること
+- 変更の置き場所: **main にローカルコミットだけして、push していない。** 1:00 の枠の senmaizuke-kombu はすでに origin に出ている（この枠の開始時点で main と origin/main は一致）。誰がビルドなしで push したかは記録が無く確かめていない
+- push 後にやること: `npx tsx scripts/check-article-links.ts` → `npx tsx scripts/indexnow.ts` → `npx tsx scripts/generate-sns.ts --slug shiraita-kombu`
+- 既存記事の強化もこの枠では行っていない。どれもビルドを通せず push できないため、ローカルコミットを積み増すより、ビルドが直ってから回すほうが安全と判断した
