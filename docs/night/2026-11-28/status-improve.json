@@ -1,0 +1,13 @@
+{
+  "slot": "improve",
+  "title": "既存記事の改善",
+  "startedAt": "2026-11-28T16:00:04.593Z",
+  "minutes": 3,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の改善: 千枚漬けにFAQを足したがビルドが止まり保留（node_modules の Next.js が古い）",
+    "千枚漬けの記事に「簡単に作るには」のFAQを足した（農水省・昆布協会の原文の範囲）"
+  ],
+  "exit": 0,
+  "trouble": []
+}
