@@ -1,0 +1,12 @@
+{
+  "slot": "create",
+  "title": "新規記事",
+  "startedAt": "2026-11-28T18:00:03.603Z",
+  "minutes": 6,
+  "limitMinutes": 100,
+  "commits": [
+    "白板昆布（バッテラ昆布）の記事を追加（ビルドが通らず未push・保留）"
+  ],
+  "exit": 0,
+  "trouble": []
+}
