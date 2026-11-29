@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-11-29T14:00:05.364Z",
+  "minutes": 26,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の分析: 登録36/48（検出7・クロール済み未登録0）・AI引用11/46・ビルドは再実行で通る、次は松前漬けの「失敗しないコツ」と産地ページのItemList"
+  ],
+  "exit": 0,
+  "trouble": []
+}
