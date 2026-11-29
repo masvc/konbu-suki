@@ -25,3 +25,12 @@
   - ヨウ素の注意は既存の節・FAQ のまま
 - dateModified: 2026-11-27 → 2026-11-30
 - 次: 人の URL 検査（hare の次）。効果は初回クロール後の AI「松前漬け 作り方」で見る
+
+## 2. /origin/*（産地ページ7本）に ItemList の構造化データ
+
+- URL: https://konbu-suki.com/origin/hidaka を含む7本（記事ではないが分析トップ10の #9 で改善枠の担当）
+- 直した日: 2026-11-30
+- 直した理由: GSC で /origin/hidaka が 52表示・19.7位・クリック0（CTR課題・順位改善チャンスに初めて入った）。AI「昆布 種類」は2回とも /origin/hidaka・/origin/nagakombu を引いた。産地ページの構造化データはパンくずだけだった（4夜未着手）
+- title / description: 変更なし（meta-check 要修正0）
+- 足した内容: src/app/origin/[slug]/page.tsx に ItemList（name「<産地>の商品」・ページに並ぶ商品の表示順・url と name だけ）。/category/* と同じ書き方で、rating や順位の意味は持たせていない。商品0件のページには出さない。DB は読むだけ（既存のクエリのまま）
+- 次: 12-07 夜ごろ、/origin/hidaka の GSC（表示・順位）と AI「昆布 種類」を前後で比べる

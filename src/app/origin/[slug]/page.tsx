@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { prisma } from "@/lib/prisma";
-import { ORIGINS, type OriginSlug } from "@/lib/constants";
+import { ORIGINS, SITE_URL, type OriginSlug } from "@/lib/constants";
 import { originMeta } from "@/lib/page-meta";
 import { ORIGIN_COLUMNS } from "@/lib/origin-columns";
 import { ProductCard } from "@/components/ProductCard";
@@ -29,8 +29,29 @@ export default async function OriginPage({ params }: Props) {
     orderBy: [{ isFeatured: "desc" }, { rating: "desc" }],
   });
 
+  // /category/* と同じ書き方。ページに並んでいる商品をそのまま ItemList にする。
+  // 並び順は表示順で、おすすめ順位ではないので rating や順位の意味は持たせない。
+  const itemListJsonLd =
+    products.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: `${origin.label}の商品`,
+          numberOfItems: products.length,
+          itemListElement: products.map((p, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            url: `${SITE_URL}/product/${p.id}`,
+            name: p.name,
+          })),
+        }
+      : null;
+
   return (
     <main className="flex-1">
+      {itemListJsonLd && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd).replace(/</g, "\\u003c") }} />
+      )}
       <section className="bg-gradient-to-b from-[#f8faf8] to-white border-b border-gray-100">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 py-8">
           <Breadcrumb items={[{ label: origin.label }]} />
