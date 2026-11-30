@@ -38,6 +38,26 @@ const searchFilter = {
   },
 };
 
+/**
+ * 同じ長さの直前の期間を返す。
+ * "28daysAgo"〜"today"（両端を含む29日）なら "57daysAgo"〜"29daysAgo"。
+ * 日付指定（YYYY-MM-DD）なら、開始日の前日を終わりにして同じ日数ぶん遡る。
+ */
+function previousRange(startDate: string, endDate: string): { startDate: string; endDate: string } {
+  const rel = /^(\d+)daysAgo$/.exec(startDate);
+  if (rel && endDate === "today") {
+    const n = parseInt(rel[1]);
+    return { startDate: `${2 * n + 1}daysAgo`, endDate: `${n + 1}daysAgo` };
+  }
+  const s = new Date(`${startDate}T00:00:00Z`);
+  const e = new Date(`${endDate}T00:00:00Z`);
+  const days = Math.round((e.getTime() - s.getTime()) / 86400000) + 1;
+  const pe = new Date(s.getTime() - 86400000);
+  const ps = new Date(pe.getTime() - (days - 1) * 86400000);
+  const f = (d: Date) => d.toISOString().slice(0, 10);
+  return { startDate: f(ps), endDate: f(pe) };
+}
+
 async function main() {
   const { startDate, endDate } = parseDateArgs();
 
@@ -275,6 +295,59 @@ async function main() {
     }
   } catch (e) {
     console.log(`  記事起点の取得に失敗: ${e instanceof Error ? e.message : String(e)}`);
+  }
+
+  // ── 2d. 前期間比 ──
+  // 同じ長さの直前の期間と、CTA のイベント別回数を並べる。
+  // 「増えた」と言うには前期間と並べる必要があるため、既定で出す。
+  try {
+    const prev = previousRange(startDate, endDate);
+    const events = [...CTA_EVENTS, ...ARTICLE_CTA_EVENTS.filter((e) => !CTA_EVENTS.includes(e))];
+    const countByEvent = async (range: { startDate: string; endDate: string }) => {
+      const res = await ad.properties.runReport({
+        property: PROPERTY_ID,
+        requestBody: {
+          dateRanges: [range],
+          dimensions: [{ name: "eventName" }],
+          metrics: [{ name: "eventCount" }],
+          dimensionFilter: {
+            orGroup: {
+              expressions: events.map((e) => ({
+                filter: { fieldName: "eventName", stringFilter: { value: e, matchType: "EXACT" as const } },
+              })),
+            },
+          },
+        },
+      });
+      const m = new Map<string, number>();
+      for (const row of res.data.rows || []) {
+        m.set(row.dimensionValues![0].value ?? "", Number(row.metricValues![0].value ?? 0));
+      }
+      return m;
+    };
+    const [cur, before] = await Promise.all([countByEvent({ startDate, endDate }), countByEvent(prev)]);
+    console.log(`\n[2d] 前期間比（今期 ${startDate}〜${endDate} / 前期間 ${prev.startDate}〜${prev.endDate}）`);
+    console.log(`  ${"イベント".padEnd(24)} ${"今期".padStart(5)} ${"前期間".padStart(6)} ${"差".padStart(5)}`);
+    console.log("  " + "-".repeat(44));
+    const sum = (m: Map<string, number>, f: (e: string) => boolean) =>
+      [...m.entries()].filter(([e]) => f(e)).reduce((a, [, v]) => a + v, 0);
+    for (const e of events) {
+      const c = cur.get(e) ?? 0;
+      const p = before.get(e) ?? 0;
+      if (c === 0 && p === 0) continue;
+      const d = c - p;
+      console.log(`  ${e.padEnd(24)} ${String(c).padStart(5)} ${String(p).padStart(6)} ${(d > 0 ? `+${d}` : String(d)).padStart(5)}`);
+    }
+    for (const [label, f] of [
+      ["Amazon（amazon を含む）", (e: string) => e.includes("amazon")],
+      ["楽天（rakuten を含む）", (e: string) => e.includes("rakuten")],
+    ] as const) {
+      const c = sum(cur, f);
+      const p = sum(before, f);
+      console.log(`  ${label.padEnd(22)} ${String(c).padStart(5)} ${String(p).padStart(6)} ${(c - p > 0 ? `+${c - p}` : String(c - p)).padStart(5)}`);
+    }
+  } catch (e) {
+    console.log(`  前期間比の取得に失敗: ${e instanceof Error ? e.message : String(e)}`);
   }
 
   // ── 3. AI流入のCTAクリック内訳 ──
