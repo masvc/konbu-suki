@@ -1,0 +1,15 @@
+{
+  "slot": "improve",
+  "title": "既存記事の改善",
+  "startedAt": "2026-11-30T16:00:04.600Z",
+  "minutes": 4,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の改善枠の記録: 保存方法のtitle・クーブジューシーの由来・前期間比",
+    "アフィリクリックの前期間比を ai-quality.ts に足した",
+    "クーブジューシーに名前の由来と昆布ロードの節・FAQを足した",
+    "昆布の保存方法の title と description を検索語に合わせて書き直した"
+  ],
+  "exit": 0,
+  "trouble": []
+}
