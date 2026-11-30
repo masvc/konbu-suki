@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-11-30T14:00:03.589Z",
+  "minutes": 27,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の分析: 正月の昆布締めは締め切りに間に合わず・保存方法のtitleを次に直す（登録37/49・AI引用14/47）"
+  ],
+  "exit": 0,
+  "trouble": []
+}
