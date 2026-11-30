@@ -136,7 +136,7 @@ export const GUIDES: Record<string, Guide> = {
       },
       {
         heading: "おにぎりに昆布を使う3つの方法（とろろ昆布・おぼろ昆布・昆布茶）",
-        body: "昆布をおにぎりに使う方法は、資料に出てくるものだけでも3通りあります。どれが良いかではなく、昆布をどこに置くかの違いです。\n\n**とろろ昆布をまぶす** 富山のとろろ昆布のおにぎりは、握ったあとに外側へまぶします。ほぐれやすいので、表面全体を覆う形になります。\n\n**おぼろ昆布で包む** 農林水産省「にっぽん伝統食図鑑」のおぼろ昆布は、食べ方に「おにぎりを包んだり」を挙げています。おぼろ昆布は昆布の表面を薄く削いだもので、一枚の形が残るため、海苔のように包めます。\n\n**昆布茶を混ぜる** 日本昆布協会の「昆布茶おにぎり」は、炊き立てのご飯に昆布茶を入れてよく和えてから握ります。1人分（ご飯240g）に昆布茶7gです。\n\n昆布の量で比べると、とろろ昆布は1個あたり5g、昆布茶は1人分で7gと、重さはあまり変わりません。ただ、昆布茶は塩分が高い食品なので、同じくらいの重さでも塩分は大きく違います。値は「とろろ昆布のおにぎりの塩分とヨウ素」の節にまとめています。\n\n出典: 農林水産省「うちの郷土料理」とろろ昆布のおにぎり 富山県 https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/37_7_toyama.html ／ 農林水産省「にっぽん伝統食図鑑」おぼろ昆布 https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/oborokonbu.html ／ 日本昆布協会「昆布茶おにぎり」 https://kombu.or.jp/recipe/2494",
+        body: "昆布をおにぎりに使う方法は、資料に出てくるものだけでも3通りあります。どれが良いかではなく、昆布をどこに置くかの違いです。\n\n**とろろ昆布をまぶす** 富山のとろろ昆布のおにぎりは、握ったあとに外側へまぶします。ほぐれやすいので、表面全体を覆う形になります。\n\n**おぼろ昆布で包む** 農林水産省「にっぽん伝統食図鑑」のおぼろ昆布は、食べ方に「おにぎりを包んだり」を挙げています。おぼろ昆布は昆布の表面を薄く削いだもので、一枚の形が残るため、海苔のように包めます。\n\n**昆布茶を混ぜる** 日本昆布協会の「昆布茶おにぎり」は、炊き立てのご飯に昆布茶を入れてよく和えてから握ります。1人分（ご飯240g）に昆布茶7gです。\n\n昆布の量で比べると、とろろ昆布は1個あたり5g、昆布茶は1人分で7gと、重さはあまり変わりません。ただ、昆布茶は塩分が高い食品なので、同じくらいの重さでも塩分は大きく違います。値は「とろろ昆布のおにぎりの塩分とヨウ素」の節にまとめています。おにぎり以外の昆布茶の使い方は、昆布茶の使い方の記事にまとめています。\n\n出典: 農林水産省「うちの郷土料理」とろろ昆布のおにぎり 富山県 https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/37_7_toyama.html ／ 農林水産省「にっぽん伝統食図鑑」おぼろ昆布 https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/oborokonbu.html ／ 日本昆布協会「昆布茶おにぎり」 https://kombu.or.jp/recipe/2494",
         table: {
           caption: "出典: 農林水産省「うちの郷土料理」とろろ昆布のおにぎり 富山県・「にっぽん伝統食図鑑」おぼろ昆布、日本昆布協会のレシピ 2494。書かれていないものは「記載なし」",
           headers: ["使い方", "昆布を置く場所", "資料での量", "資料"],
@@ -1321,7 +1321,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-25",
     searchKeyword: "昆布茶",
     targetQuery: "昆布茶 使い方",
-    related: ["shiokombu-guide", "kombu-processed-foods", "kombu-recipes", "kombu-nutrition", "kobujime"],
+    related: ["shiokombu-guide", "kombu-processed-foods", "kombu-recipes", "kombu-nutrition", "kobujime", "tororo-kombu-onigiri"],
     sections: [
       {
         heading: "結論: 調味料として「和える・炒める・溶かして混ぜる」。量は小さじ1/2〜2",
@@ -1366,7 +1366,7 @@ export const GUIDES: Record<string, Guide> = {
       },
       {
         heading: "レシピの量を塩分とヨウ素に換算すると",
-        body: "成分表の昆布茶の値（100gあたり食塩相当量51.3g・ヨウ素26,000μg）を、グラムで書かれた量に当てはめた当サイトの計算です。昆布茶1gあたりでは、食塩相当量は約0.5g、ヨウ素は260μgになります。\n\n協会の昆布茶おにぎり（1人分に昆布茶7g）では、昆布茶だけで食塩相当量は約3.6g、ヨウ素は1,820μgです。具の鮭や明太子の分は含みません。\n\n小さじで書かれたレシピは、小さじ1杯の昆布茶が何gかを示した資料が見つからなかったため、換算していません。1杯分の量は、商品の栄養成分表示で確かめてください。\n\n成分表の値は一つの目安で、商品によって違います。",
+        body: "成分表の昆布茶の値（100gあたり食塩相当量51.3g・ヨウ素26,000μg）を、グラムで書かれた量に当てはめた当サイトの計算です。昆布茶1gあたりでは、食塩相当量は約0.5g、ヨウ素は260μgになります。\n\n協会の昆布茶おにぎり（1人分に昆布茶7g）では、昆布茶だけで食塩相当量は約3.6g、ヨウ素は1,820μgです。具の鮭や明太子の分は含みません。昆布茶をご飯に混ぜるのではなく、とろろ昆布を外側にまぶす富山のおにぎりとの比べ方は、とろろ昆布のおにぎりの作り方の記事にまとめています。\n\n小さじで書かれたレシピは、小さじ1杯の昆布茶が何gかを示した資料が見つからなかったため、換算していません。1杯分の量は、商品の栄養成分表示で確かめてください。\n\n成分表の値は一つの目安で、商品によって違います。",
         table: {
           caption: "文部科学省「日本食品標準成分表（八訂）増補2023年」の昆布茶（16051）の値を、量に当てはめた当サイトの計算。商品によって違う",
           headers: ["昆布茶の量", "食塩相当量", "ヨウ素", "当てはめた例"],
@@ -3984,7 +3984,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-30",
     searchKeyword: "昆布 レシピ",
     targetQuery: "昆布 レシピ",
-    related: ["kombumaki", "kobujime", "matsumaezuke", "kubu-irichi", "kubu-jushi", "senmaizuke-kombu", "shiraita-kombu", "kombu-tsukudani", "shiokombu-guide", "kombu-cha-uses","nanakusa-gayu-dashi", "toshikoshi-soba-dashi", "yudofu-kombu", "oden-kombu", "kombu-oyatsu-guide", "kombu-history", "kombu-storage", "how-to-make-dashi", "kombu-water"],
+    related: ["kombumaki", "kobujime", "matsumaezuke", "kubu-irichi", "kubu-jushi", "senmaizuke-kombu", "shiraita-kombu", "tororo-kombu-onigiri", "kombu-tsukudani", "shiokombu-guide", "kombu-cha-uses", "nanakusa-gayu-dashi", "toshikoshi-soba-dashi", "yudofu-kombu", "oden-kombu", "kombu-oyatsu-guide", "kombu-history", "kombu-storage", "how-to-make-dashi", "kombu-water"],
     sections: [
       {
         heading: "結論: 何を作るかより、どれだけ時間があるかで選ぶ",
