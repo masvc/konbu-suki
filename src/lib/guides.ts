@@ -3304,7 +3304,7 @@ export const GUIDES: Record<string, Guide> = {
     image: "/guide/tororo-oboro.webp",
     imageAlt: "細かくほぐれたとろろ昆布と、薄く透けるおぼろ昆布を一枚ずつ並べて質感の違いを示した写真",
     datePublished: "2026-11-05",
-    dateModified: "2026-11-23",
+    dateModified: "2026-12-01",
     searchKeyword: "とろろ昆布",
     targetQuery: "とろろ昆布 おぼろ昆布 違い",
     related: ["gagome-kombu", "kombu-types", "shiokombu-guide", "kombu-processed-foods", "yudofu-kombu", "kobujime-arrange", "how-to-choose-kombu", "shiraita-kombu", "tororo-kombu-onigiri"],
@@ -3328,7 +3328,7 @@ export const GUIDES: Record<string, Guide> = {
       },
       {
         heading: "とろろ昆布は重ねた側面を削る",
-        body: "とろろ昆布は、甘酢に浸した昆布を何枚も重ねて固め、その側面を機械で削って作ります。重ねた厚みの断面を削るため、繊維が細かく切れて、ほぐれやすい形になります。\n\n農林水産省の資料では「酢に漬けた昆布を何枚も重ねて、その側面を削った物」とされ、「数種類の昆布を重ねて固め」られると説明されています。1種類の昆布だけで作るものではありません。\n\n富山では日常的に食べられています。「最もポピュラーな食べ方がとろろ昆布のおにぎり」で、「おにぎり以外にも、そのまま温かいご飯に乗せたり、温かい麺類や汁物に入れたりして食べられることが多い」とされています。汁物に入れるとすぐにほどけるため、だしを取らずに昆布の味を出したいときにも使えます。\n\n出典: 日本昆布協会「こんぶネット」 昆布の種類 https://kombu.or.jp/power/shurui / 農林水産省「にっぽん伝統食図鑑」とろろ昆布 https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/tororo_konbu.html",
+        body: "とろろ昆布は、甘酢に浸した昆布を何枚も重ねて固め、その側面を機械で削って作ります。重ねた厚みの断面を削るため、繊維が細かく切れて、ほぐれやすい形になります。\n\n農林水産省の資料では「酢に漬けた昆布を何枚も重ねて、その側面を削った物」とされ、「数種類の昆布を重ねて固め」られると説明されています。1種類の昆布だけで作るものではありません。\n\n富山では日常的に食べられています。同じ資料は、富山でいちばん一般的な食べ方をとろろ昆布のおにぎりとし、「おにぎり以外にも、そのまま温かいご飯に乗せたり、温かい麺類や汁物に入れたりして食べられることが多い」とされています。汁物に入れるとすぐにほどけるため、だしを取らずに昆布の味を出したいときにも使えます。富山のとろろ昆布のおにぎりの分量（6個分で黒とろろ30g）と作り方は、とろろ昆布のおにぎりの記事にまとめています。\n\n出典: 日本昆布協会「こんぶネット」 昆布の種類 https://kombu.or.jp/power/shurui / 農林水産省「にっぽん伝統食図鑑」とろろ昆布 https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/tororo_konbu.html",
       },
       {
         heading: "おぼろ昆布は一枚の表面を削ぐ",
