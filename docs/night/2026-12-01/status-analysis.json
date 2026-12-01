@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-12-01T14:00:04.973Z",
+  "minutes": 23,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の分析: 登録38/50・AI引用15/48・次は鯛の昆布締めの日持ちFAQ"
+  ],
+  "exit": 0,
+  "trouble": []
+}
