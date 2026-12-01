@@ -1,0 +1,12 @@
+{
+  "slot": "maintain",
+  "title": "点検と内部リンク",
+  "startedAt": "2026-12-01T20:00:05.413Z",
+  "minutes": 14,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の点検枠の記録（孤立0・IndexNow 388件・楽天は候補2件とも別商品で適用0）"
+  ],
+  "exit": 0,
+  "trouble": []
+}
