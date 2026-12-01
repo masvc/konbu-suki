@@ -61,7 +61,35 @@ function bodyLength(slug: string): number {
   return g.sections.reduce((sum, s) => sum + s.body.length, 0);
 }
 
+/** googleapis のエラーから HTTP ステータスを取り出す。取れなければ null。 */
+function httpStatus(e: unknown): number | null {
+  const x = e as { code?: unknown; status?: unknown; response?: { status?: unknown } };
+  for (const v of [x?.response?.status, x?.status, x?.code]) {
+    const n = typeof v === "string" ? Number(v) : v;
+    if (typeof n === "number" && Number.isFinite(n)) return n;
+  }
+  return null;
+}
+
+/**
+ * Google の API は夜によって一時的に 500/502/503 を返す（GA4 で実際にあった）。
+ * 5xx のときだけ、間を空けて最大2回やり直す。4xx（権限・URL の誤り）はやり直さない。
+ */
+const RETRY_WAITS_MS = [2000, 5000];
+
 async function inspect(sc: ReturnType<typeof getSearchConsoleClient>, url: string) {
+  for (let attempt = 0; ; attempt++) {
+    const r = await inspectOnce(sc, url);
+    if (r.status === null || r.status < 500 || attempt >= RETRY_WAITS_MS.length) return r.result;
+    console.log(`  ${url} が ${r.status} を返した。${RETRY_WAITS_MS[attempt] / 1000}秒後にやり直す`);
+    await new Promise((res) => setTimeout(res, RETRY_WAITS_MS[attempt]));
+  }
+}
+
+async function inspectOnce(
+  sc: ReturnType<typeof getSearchConsoleClient>,
+  url: string,
+): Promise<{ status: number | null; result: { state: string; lastCrawl: string | null; googleCanonical: string | null } }> {
   try {
     const res = await (
       sc as unknown as {
@@ -86,15 +114,21 @@ async function inspect(sc: ReturnType<typeof getSearchConsoleClient>, url: strin
     });
     const r = res.data?.inspectionResult?.indexStatusResult ?? {};
     return {
-      state: r.coverageState ?? "取得できず",
-      lastCrawl: r.lastCrawlTime ?? null,
-      googleCanonical: r.googleCanonical ?? null,
+      status: null,
+      result: {
+        state: r.coverageState ?? "取得できず",
+        lastCrawl: r.lastCrawlTime ?? null,
+        googleCanonical: r.googleCanonical ?? null,
+      },
     };
   } catch (e) {
     return {
-      state: `取得できず（${e instanceof Error ? e.message.slice(0, 50) : ""}）`,
-      lastCrawl: null,
-      googleCanonical: null,
+      status: httpStatus(e),
+      result: {
+        state: `取得できず（${e instanceof Error ? e.message.slice(0, 50) : ""}）`,
+        lastCrawl: null,
+        googleCanonical: null,
+      },
     };
   }
 }
