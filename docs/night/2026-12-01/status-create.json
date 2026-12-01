@@ -1,0 +1,13 @@
+{
+  "slot": "create",
+  "title": "新規記事",
+  "startedAt": "2026-12-01T18:00:05.972Z",
+  "minutes": 7,
+  "limitMinutes": 100,
+  "commits": [
+    "昆布レシピ集に刻み昆布の煮物への案内を足した",
+    "刻み昆布の煮物の記事を追加した"
+  ],
+  "exit": 0,
+  "trouble": []
+}
