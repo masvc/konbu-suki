@@ -70,6 +70,9 @@ AI引用は **1回目 13/44、毎回引用7・一部だけ8・引用なし29**�
 11-30 夜の仕上げ枠（12-01 07:00）: **4枠ともビルドが通った**（held.md 無し）。改善枠は「高（11-30 夜）」の上3つ（kombu-storage の title e3a6f61・kubu-jushi の由来 b8c1327・前期間比 2bb38a7）。新規枠は tororo-kombu-onigiri（ca3dc26）と tororo-oboro の引用の修正（0029ce5）。
 点検枠は孤立0・related 補強1本（338a1ab）・楽天は候補3件とも別商品で適用0・IndexNow 387件・#301 の楽天404は5夜目。index-status の再試行は未着手のまま。改善枠は `npm run links` を権限で回せず（kombu.or.jp の1本は手で200を確認）。inbox の未処理・[!] は無し
 
+12-01 夜の仕上げ枠（12-02 07:00）: **4枠ともビルドが通った**（1回目に止まり1回だけ再実行）。改善枠は「高（12-01 夜）」の1番（kobujime-tai の日持ち FAQ d2c4580）と2番の半分（5xx の再試行 c417409）。新規枠は kizami-kombu-nimono（4fecfc0）と kombu-recipes からの案内（2775ee3）。
+点検枠は孤立0/49・IndexNow 388件・楽天は候補2件とも別商品で適用0・#301 の楽天404は6夜目・Lighthouse は API 上限で測れず。held.md は起動時に未追跡の `scripts/related-count-tmp.ts` を stash へ退避しただけ（記事の保留は無し）。改善枠は今夜も `npm run links` を権限で回せず（出典3本は手で200を確認）。inbox の未処理・[!] は無し
+
 ---
 
 ## いまの方針（2026-12-01 夜）
@@ -183,6 +186,7 @@ kubu-jushi（11-29 公開・未認識）は表に足さない。本文 151〜152
   - 根拠: 今夜も URL 検査のエラーは0。ただし今夜 GA4 の API が1回目 502 を返した（同じ Google の API 群で一時的な失敗は起きる）。11-20 に7本・11-25 に1本、URL 検査が取れなかった実績がある
   - 中身は「高（11-27 夜）」の項目どおり（失敗した URL だけ最後に間隔を空けて再試行、それでも取れなければ前夜の json の値を「前夜の値」と明記して md に出す。取れないものを未登録に数えない）
 - [ ] **人の URL 検査: matsumaezuke → toshikoshi-soba-dashi → nanakusa-gayu-dashi → kobujime-hare → kombu-cha-uses → kobujime・tororo-oboro → kombu-storage → kobujime-tai → senmaizuke-kombu → kubu-irichi → kubu-jushi → miyako-kombu**（季節・技術SEO・信頼性）— 夜間ではできない。仕上げ枠が報告の先頭に載せる
+  — 12-02 仕上げ枠: 報告に優先5本と kobujime-tai（12-02 に FAQ を足し済み）を載せた。新記事 kizami-kombu-nimono は次の分析枠の URL 検査で状態を見てから足す
   - 根拠: 松前漬け・年越しは検出、七草は未認識で、3本とも一度も取得されていない（12月上旬が締め切り）。展開クエリには答え切っている。
     kombu-storage は 12-01 の title（e3a6f61）が未取得（最終 11-29）。kombu-cha-uses は 11-23 の title が 11-13 の版のまま（85表示・6.8位・0）
 - [ ] **shiokombu-guide をクロール前後7日で比べる**（CTR・測り方）— **12-02 夜の分析**（既出の予定）
