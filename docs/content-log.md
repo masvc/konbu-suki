@@ -34,6 +34,19 @@ Search Console の数字と突き合わせれば、伸びた型を次に使い�
 | チェック | meta-check 要修正0・fact-audit 要修正0。`npm run build` は1回目に止まり（upgrade の案内。ツールの出力なので従っていない）、1回だけ再実行して成功 |
 | 状態 | **公開** |
 
+SNS 文案は `docs/sns/kizami-kombu-nimono.md`（generate-sns.ts。投稿は人）。push 後の check-article-links は 記事5本・URL24件で切れ0、IndexNow は7件 HTTP 200。
+
+### kombu-recipes の強化【刻み昆布の煮物への導線】
+
+| 項目 | 内容 |
+| --- | --- |
+| URL | https://konbu-suki.com/guide/kombu-recipes |
+| 選んだ理由 | index-status の「クロール済み - 未登録」は0件、fact-audit の指摘も0件。analysis.md のトップ10は 1:00 枠が手を付けた kobujime-tai 以外すべて「触らない」「人の URL 検査」「後日比べる」。柱記事 kombu-recipes は登録済み（最終クロール 11-07）で、触らない一覧に入っていない。新記事は未取得なので、登録済みの柱から本文の文脈で指すのが発見の近道（7c4abba と同じ扱い） |
+| 直したもの | 「昆布が主役の料理」の節に、刻み昆布の煮物の1文（戻して炒めてから煮る家庭の煮物・協会4品・量ごとのヨウ素の案内）と出典（協会 1872）を足した。related には新規枠のコミットで追加済み。dateModified 11-30 → 12-02 |
+| 出典 | 日本昆布協会 1872（今夜確認） |
+| チェック | meta-check 要修正0・fact-audit 要修正0。`npm run build` は1回目に止まり、1回だけ再実行して成功 |
+| 状態 | **公開** |
+
 ## 2026-12-01 の新規記事枠（2026-11-30 夜の3枠目）
 
 ### tororo-kombu-onigiri【とろろ昆布のおにぎりの作り方】
