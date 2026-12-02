@@ -1,0 +1,12 @@
+{
+  "slot": "create",
+  "title": "新規記事",
+  "startedAt": "2026-12-02T18:00:02.587Z",
+  "minutes": 0,
+  "limitMinutes": 100,
+  "commits": [],
+  "exit": 1,
+  "trouble": [
+    "・claude が異常終了（exit 1）"
+  ]
+}
