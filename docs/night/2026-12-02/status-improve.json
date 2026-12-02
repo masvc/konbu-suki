@@ -1,0 +1,12 @@
+{
+  "slot": "improve",
+  "title": "既存記事の改善",
+  "startedAt": "2026-12-02T16:00:04.576Z",
+  "minutes": 0,
+  "limitMinutes": 100,
+  "commits": [],
+  "exit": 1,
+  "trouble": [
+    "・claude が異常終了（exit 1）"
+  ]
+}
