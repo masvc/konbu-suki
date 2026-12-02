@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-12-02T14:00:04.360Z",
+  "minutes": 14,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の分析を書いた（登録38/51・検出9・クロール済み未登録0、AI引用6/49は測り方の揺れと判断）"
+  ],
+  "exit": 0,
+  "trouble": []
+}
