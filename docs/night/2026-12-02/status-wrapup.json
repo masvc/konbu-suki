@@ -1,0 +1,12 @@
+{
+  "slot": "wrapup",
+  "title": "仕上げと報告",
+  "startedAt": "2026-12-02T22:00:04.961Z",
+  "minutes": 0,
+  "limitMinutes": 100,
+  "commits": [],
+  "exit": 1,
+  "trouble": [
+    "・claude が異常終了（exit 1）"
+  ]
+}
