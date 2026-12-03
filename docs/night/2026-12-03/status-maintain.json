@@ -1,0 +1,13 @@
+{
+  "slot": "maintain",
+  "title": "点検と内部リンク",
+  "startedAt": "2026-12-03T20:00:04.980Z",
+  "minutes": 14,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間実行の記録: 点検枠（孤立記事0・楽天の適用0件・IndexNow 389件）",
+    "昆布のきんぴらとクーブイリチーを related と本文で相互につないだ"
+  ],
+  "exit": 0,
+  "trouble": []
+}
