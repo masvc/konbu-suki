@@ -52,6 +52,18 @@ SNS 文案は `docs/sns/kombu-kinpira.md`（generate-sns.ts。投稿は人）。
 | 書かなかったもの | 5倍酢の酸度（資料を開いていない）、配合を変えたときの味の違い（資料なし） |
 | 状態 | **公開** |
 
+### クロール済み - 未登録の4本への内部リンク
+
+12-04 03:11 に index-status を取り直した（night/2026-12-03/index-status.md。分析枠が出していなかったため）。登録 38/52・**クロール済み - 未登録 4**（kizami-kombu-nimono・kubu-jushi・toshikoshi-soba-dashi・nanakusa-gayu-dashi。4本とも 12-03 04:01 に同時に取得）・検出3・未認識7。
+
+4本は本文を 11月中〜12-02 に整えてあり、展開の問いにも答えている。本文はプレーンテキストで本文中のリンクが無く、内部リンクは related だけ。被リンクは 4〜5本で、登録済みの記事から指しているのは一部だったので、**登録済みで話題の近い記事の related に足した**:
+- kombu-water → toshikoshi-soba-dashi・nanakusa-gayu-dashi（年越しは「前の晩に昆布水を仕込む」節がある）
+- yudofu-kombu → toshikoshi-soba-dashi（冬の昆布だし）
+- tororo-kombu-onigiri → kubu-jushi（昆布を使う郷土のご飯もの）
+- oden-kombu → kizami-kombu-nimono（昆布を食べる家庭の煮物）
+
+本文は変えていない（同時取得の直後で、中身を足す根拠が無い）。次の分析枠で、4本が登録に進むか・止まったままかを見る。止まったままなら、人の URL 検査の依頼に入れる。
+
 kobujime-tips の「苦い」「ねっとり」: 検索で出たのは料理サイトだけで、原因を書いた公的・団体の資料は見つからなかった。東京家政大学のリポジトリの PDF（2011_k_0530）は画像のみで本文を読めず使っていない。記事は変えていない。
 
 ## 2026-12-02 の新規記事枠（2026-12-01 夜の3枠目）

@@ -276,7 +276,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-12-04",
     searchKeyword: "とろろ昆布",
     targetQuery: "とろろ昆布 おにぎり",
-    related: ["tororo-oboro", "kombu-cha-uses", "kombu-history", "kombu-processed-foods"],
+    related: ["tororo-oboro", "kombu-cha-uses", "kombu-history", "kombu-processed-foods", "kubu-jushi"],
     recipe: {
       name: "とろろ昆布のおにぎり",
       category: "郷土料理",
@@ -887,7 +887,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-25",
     searchKeyword: "日高昆布",
     targetQuery: "おでん 昆布",
-    related: ["yudofu-kombu", "how-to-make-dashi", "kombu-recipes", "kombu-types", "kombumaki", "kombu-tsukudani"],
+    related: ["yudofu-kombu", "how-to-make-dashi", "kombu-recipes", "kombu-types", "kombumaki", "kombu-tsukudani", "kizami-kombu-nimono"],
     sections: [
       {
         heading: "結論: おでんの昆布は「だし」と「結び昆布の具」の2役",
@@ -1623,7 +1623,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-13",
     searchKeyword: "利尻昆布",
     targetQuery: "湯豆腐 昆布",
-    related: ["kombu-water", "how-to-make-dashi", "tororo-oboro", "kombu-comparison", "oden-kombu"],
+    related: ["kombu-water", "how-to-make-dashi", "tororo-oboro", "kombu-comparison", "oden-kombu", "toshikoshi-soba-dashi"],
     recipe: {
       name: "湯豆腐（とろろ昆布入り）",
       category: "鍋料理",
@@ -3595,7 +3595,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-16",
     searchKeyword: "昆布水 作り方",
     targetQuery: "昆布水 作り方",
-    related: ["how-to-make-dashi", "kombu-katsuo-dashi", "kombu-recipes", "kombu-storage", "yudofu-kombu"],
+    related: ["how-to-make-dashi", "kombu-katsuo-dashi", "kombu-recipes", "kombu-storage", "yudofu-kombu", "toshikoshi-soba-dashi", "nanakusa-gayu-dashi"],
     recipe: {
       name: "昆布水（水出しの昆布だし）",
       recipeYield: "約1.5L",
