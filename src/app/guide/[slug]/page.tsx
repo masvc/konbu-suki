@@ -252,7 +252,15 @@ export default async function GuidePage({ params }: Props) {
           ))}
         </div>
 
-        {/* 記事の末尾にも1組。本文の途中で出していても、読み終わりにもう一度 */}
+        {/* FAQ: 本文で残った疑問をここで解消する */}
+        {guide.faq && guide.faq.length > 0 && (
+          <section className="mt-10">
+            <h2 className="text-base sm:text-lg font-bold text-gray-900 mb-4">よくある質問</h2>
+            <FaqAccordion items={guide.faq} />
+          </section>
+        )}
+
+        {/* 商品CTA: 疑問が解けた読者に次の行き先を見せる */}
         {articleProducts.products.length > 0 && (
           <ArticleProducts
             products={articleProducts.products}
@@ -260,19 +268,11 @@ export default async function GuidePage({ params }: Props) {
           />
         )}
 
-        {/* 関連商品CTA */}
         {guide.searchKeyword && (
           <div className="mt-10 rounded-xl border border-[#b7e4c7] bg-[#f8faf8] p-5">
             <p className="text-sm font-bold text-gray-900 mb-3">関連商品を探す</p>
             <ShopCTA keyword={guide.searchKeyword} source={slug} />
           </div>
-        )}
-
-        {guide.faq && guide.faq.length > 0 && (
-          <section className="mt-10">
-            <h2 className="text-base sm:text-lg font-bold text-gray-900 mb-4">よくある質問</h2>
-            <FaqAccordion items={guide.faq} />
-          </section>
         )}
 
         {/* 参考文献 */}
