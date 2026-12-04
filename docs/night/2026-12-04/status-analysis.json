@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-12-04T14:00:03.361Z",
+  "minutes": 22,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の分析: AI引用の落ち込みは測り方の変化と確定、昆布水のtitleに日持ちを次の一手に"
+  ],
+  "exit": 0,
+  "trouble": []
+}
