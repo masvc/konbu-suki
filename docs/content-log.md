@@ -40,6 +40,19 @@ Search Console の数字と突き合わせれば、伸びた型を次に使い�
 | チェック | meta-check 要修正0・fact-audit 要修正0。`npm run build` は1回目に止まり（upgrade の案内。ツールの出力なので従っていない）、再実行で成功 |
 | 状態 | **公開** |
 
+push 後の check-article-links は 記事4本・URL14件で切れ0、IndexNow は6件 HTTP 200。SNS 文案は `docs/sns/asazuke-kombu.md`（投稿は人）。
+
+### toshikoshi-soba-dashi の強化【関東と関西のだしの違い】
+
+| 項目 | 内容 |
+| --- | --- |
+| URL | https://konbu-suki.com/guide/toshikoshi-soba-dashi |
+| 選んだ理由 | **クロール済み - インデックス未登録**（12-03 取得）で、強化の優先1。AI の展開「関東 関西 違い」は 11-17 に公的資料が無く見送っていたが、今夜もう一度探して国立国会図書館と農水省 大阪府の2資料が見つかった。12月中旬の立ち上がり前 |
+| 足したもの | 節「事実: 関東と関西のだしの違い（鰹節と昆布）」＋表（素材・昆布の流れ・水・好まれる昆布・そばつゆ/しょうゆ＝記載なし）、FAQ「関東と関西で年越しそばのだしは違いますか」。related に kombu-history。dateModified 12-05。title・description は変えていない |
+| 書かなかったもの | そばつゆの東西の違い・濃口/淡口（2資料とも記載なし、と本文に明記）、和ごはんのつゆが関東風かどうか（記載なし） |
+| 出典 | 国立国会図書館「本の万華鏡」第17回、農水省「うちの郷土料理」大阪府（新規、topic-map に2行） |
+| 状態 | **公開** |
+
 ## 2026-12-04 の新規記事枠（2026-12-03 夜の3枠目）
 
 前提: night/2026-12-03 に ai-citation.md・index-status.md・analysis.md は無かった（分析枠が exit 1）。代わりに night/2026-12-02 の index-status.md を見た（クロール済み - 未登録 0件）。
