@@ -53,6 +53,14 @@ push 後の check-article-links は 記事4本・URL14件で切れ0、IndexNow �
 | 出典 | 国立国会図書館「本の万華鏡」第17回、農水省「うちの郷土料理」大阪府（新規、topic-map に2行） |
 | 状態 | **公開** |
 
+push 後の check-article-links は 記事1本・URL6件で切れ0、IndexNow 3件 HTTP 200。
+
+### 触らなかったもの
+
+- nanakusa-gayu-dashi・kubu-jushi（クロール済み - 未登録）: 本文が AI の展開（「出汁 使うのか」「由来」「とは」「特徴」）に答えていて、足せる問いの新しい資料が無い。七草は「由来」の FAQ も既にある。人の URL 検査を待つ
+- analysis のトップ10の残り（matsumaezuke・kombu-cha-uses は人の URL 検査、shiokombu・kombu-storage・/origin/hidaka は日付を決めて測る段階、kobujime-tips は資料なしで閉じ済み）
+- fact-audit の指摘は0件
+
 ## 2026-12-04 の新規記事枠（2026-12-03 夜の3枠目）
 
 前提: night/2026-12-03 に ai-citation.md・index-status.md・analysis.md は無かった（分析枠が exit 1）。代わりに night/2026-12-02 の index-status.md を見た（クロール済み - 未登録 0件）。
