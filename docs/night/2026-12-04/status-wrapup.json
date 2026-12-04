@@ -1,0 +1,12 @@
+{
+  "slot": "wrapup",
+  "title": "仕上げと報告",
+  "startedAt": "2026-12-04T22:00:05.582Z",
+  "minutes": 3,
+  "limitMinutes": 100,
+  "commits": [
+    "夜間の報告を書いた（新規1本・改善3件・楽天0件、登録38/52・5枠とも正常終了）"
+  ],
+  "exit": 0,
+  "trouble": []
+}
