@@ -108,6 +108,11 @@ AI引用は **1回目 13/44、毎回引用7・一部だけ8・引用なし29**�
 新規枠は asazuke-kombu（6d98767）と toshikoshi-soba-dashi の関東と関西のだし（25a47f7。国立国会図書館・農水省 大阪府の2資料が見つかった）。点検枠は孤立0/51・浅漬けへの本文リンク（f89be79）・楽天は候補2件とも別商品で適用0・IndexNow 390件・#301 の楽天404は8夜目・Lighthouse は API 上限で測れず。
 人のコミットが1件（29978ff 記事内カードを FAQ の後へ）。inbox の未処理・[!] は無し。改善枠の `npm run links` は今夜も権限で拒否（点検枠の check-article-links --all で切れ0）。GSC の最新日は今夜も 12-01 で、12-01 の kombu-storage の title 以降の効果はまだ比べられない
 
+12-05 夜の仕上げ枠（12-06 07:00）: **5枠とも exit 0（held.md 無し）**。改善枠は「高（12-05 夜）」の1・2番（asazuke の「なぜ」「コツ」85f82b6・oyatsu の都こんぶと酢こんぶ dd65668）と、クロール済み - 未登録の nanakusa に「どの昆布を使うか」（f85fe6d）。3番の kobujime-tips は改善枠が資料なしで見送り、**新規枠が厚労省「家庭での食中毒予防」を見つけて節と FAQ を足した（52d1c9b）**。
+新規枠は harihari-zuke（f0c90f4）と kombu-recipes の related（d3c255b）。点検枠は孤立0/52・はりはり漬けへの本文リンク4本（e68abb9）・楽天は候補3件とも別商品で適用0・IndexNow 391件・#301 の楽天404は9夜目・Lighthouse は API 上限で測れず。
+4番（ai-citation-check.ts の集計行）は改善枠が記事3本を優先したため未着手のまま次へ。inbox の未処理・[!] は無し。GSC の最新日は 12-02 で、kombu-storage の title（12-02 取得）の後は1日分しか無く、まだ比べられない。
+**改善枠の記録: ローカルの `npm run build` が3回に1回ほど SecurityFatalError で落ちる（node_modules が next 16.4.3 のまま。package-lock は 16.4.6）。人が `npm ci` を一度回せば解消する見込み**
+
 ---
 
 ## いまの方針（2026-12-05 夜）
@@ -277,10 +282,11 @@ kubu-jushi（11-29 公開・未認識）は表に足さない。本文 151〜152
   - 根拠: AI「昆布締め 失敗」0/2 が続く（今夜の引用元9: tankuma・chyz.ca・ymca-fg・rakuten・denverformen・serai・yahoo・youtube・houkon）。AI の検索「昆布締め 失敗 しょっぱい 腐る」「昆布締め 失敗 水っぽい 臭い」に、範囲内（3031〜3121行）の「腐」「臭」「におい」が **0件**（「しょっぱ」8・「水っぽ」5・「冷蔵」7件はある）。GSC は 85・5.0位・6（CTR 7.1%）で title は触らない
   - やること: 昆布締めの各記事（kobujime・kobujime-tai など）が既に使っている公的な出典（生の魚の扱い・冷蔵・寄生虫）を開き直し、その範囲で FAQ 1問（「昆布締めが傷んでいないか心配なときは」など）。日数や「食べられる／食べられない」の断定は出典にあるものだけ。
     **12-02・12-05 の「苦い」「ねっとり」と同じく、資料が無ければ記録だけで閉じる**
-- [ ] **ai-citation-check.ts の集計行に「検索/回・引用元/回」**（測り方）— 4番目。12-04 夜から持ち越し
+- [ ] **ai-citation-check.ts の集計行に「検索/回・引用元/回」**（測り方）— 4番目。12-04 夜から持ち越し。12-06 の改善枠は記事3本（未登録・未取得の強化）を先にして未着手
   - 根拠: 今夜も jq で手で平均した（1.25・6.5・776）。md の集計行に出せば毎夜手で並べずに済む。プロンプト・モデルは変えない
 - [ ] **人の URL 検査: toshikoshi-soba-dashi → nanakusa-gayu-dashi → matsumaezuke → kizami-kombu-nimono → asazuke-kombu（直してから）→ kombu-cha-uses → kobujime-tai → kombu-water → kobujime・tororo-oboro → kobujime-hare → miyako-kombu → senmaizuke-kombu → kubu-irichi → kombu-kinpira**（季節・技術SEO・信頼性）— 夜間ではできない。仕上げ枠が報告の先頭に載せる
   - 根拠: 年越し・七草・kizami はクロール済み - 未登録（12-03 の版。12-05 の直しは未取得）、松前漬けは一度も取得されていない。12月中旬の立ち上がりまで約1週間。kubu-jushi は 12-05 に登録されたので外した
+  - 12-06 仕上げ枠: asazuke-kombu は 12-06 に直し終えた（85f82b6）ので依頼してよい。kobujime-tips（12-06 に腐る・臭いの節。最終 11-29）と harihari-zuke（12-06 公開）を末尾に足す。報告の「URL 検査の5本」は index-status.md の自動の5本をそのまま載せた（指示どおり）
 - [ ] **（人）triage-rakuten.ts の「2本セット」と「3本セット」**・**#301 の楽天リンク切れ**・**node_modules を lockfile に揃える（`npm ci`）**・**六彩だし（/product/259）の説明文**（316表示・6.9位・15クリック・Amazon 3）・**夜間の枠の異常終了の原因（12-02 夜 4枠・12-03 夜 分析枠）**— 夜間では進めない（12-04 夜から変わらず）
 
 ## 中・低（12-05 夜）
