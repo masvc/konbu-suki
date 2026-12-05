@@ -4477,7 +4477,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-12-02",
     searchKeyword: "昆布 レシピ",
     targetQuery: "昆布 レシピ",
-    related: ["kombumaki", "kobujime", "matsumaezuke", "kubu-irichi", "kubu-jushi", "senmaizuke-kombu", "asazuke-kombu", "shiraita-kombu", "tororo-kombu-onigiri", "kizami-kombu-nimono", "kombu-kinpira", "kombu-tsukudani", "shiokombu-guide", "kombu-cha-uses", "nanakusa-gayu-dashi", "toshikoshi-soba-dashi", "yudofu-kombu", "oden-kombu", "kombu-oyatsu-guide", "kombu-history", "kombu-storage", "how-to-make-dashi", "kombu-water"],
+    related: ["kombumaki", "kobujime", "matsumaezuke", "kubu-irichi", "kubu-jushi", "senmaizuke-kombu", "asazuke-kombu", "harihari-zuke", "shiraita-kombu", "tororo-kombu-onigiri", "kizami-kombu-nimono", "kombu-kinpira", "kombu-tsukudani", "shiokombu-guide", "kombu-cha-uses", "nanakusa-gayu-dashi", "toshikoshi-soba-dashi", "yudofu-kombu", "oden-kombu", "kombu-oyatsu-guide", "kombu-history", "kombu-storage", "how-to-make-dashi", "kombu-water"],
     sections: [
       {
         heading: "結論: 何を作るかより、どれだけ時間があるかで選ぶ",

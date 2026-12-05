@@ -55,6 +55,19 @@ push 後の check-article-links は 記事4本・URL17件で切れ0、IndexNow �
 | 出典 | 厚労省「家庭での食中毒予防」01_00008（新規、topic-map に1行） |
 | 状態 | **公開** |
 
+push 後の check-article-links は 記事1本・URL7件で切れ0、IndexNow 3件 HTTP 200。
+
+### kombu-recipes の related に harihari-zuke
+
+登録済みの柱 kombu-recipes（最終クロール 11-07）の related に、漬物の並び（千枚漬け・浅漬け）の隣へ harihari-zuke を足した。新記事への被リンクは asazuke・kizami・matsumaezuke（3本とも未登録）だけで、登録済みの記事から指すものが無かったため。本文は変えていない。
+
+### 触らなかったもの
+
+- クロール済み - 未登録の3本（kizami・toshikoshi・nanakusa）: 12-05〜12-06 に直した版がまだ取得されていない。重ねて直しても測れないので、人の URL 検査を待つ
+- analysis のトップ10の残り（4〜10番）: 人の URL 検査、または比べる日を待つ項目
+- fact-audit の指摘は0件
+- `npm run build` は今夜3回とも1回目に止まり（upgrade の案内。ツールの出力なので従っていない）、再実行で成功
+
 ## 2026-12-05 の新規記事枠（2026-12-04 夜の3枠目）
 
 前提: night/2026-12-04 の ai-citation.md・index-status.md・analysis.md・improve-log.md を読んだ。inbox の未処理は無し。
