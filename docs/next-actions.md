@@ -121,6 +121,11 @@ AI引用は **1回目 13/44、毎回引用7・一部だけ8・引用なし29**�
 4番（ai-citation-check.ts の集計行）は改善枠が記事3本を優先したため未着手のまま次へ。inbox の未処理・[!] は無し。GSC の最新日は 12-02 で、kombu-storage の title（12-02 取得）の後は1日分しか無く、まだ比べられない。
 **改善枠の記録: ローカルの `npm run build` が3回に1回ほど SecurityFatalError で落ちる（node_modules が next 16.4.3 のまま。package-lock は 16.4.6）。人が `npm ci` を一度回せば解消する見込み**
 
+12-06 夜の仕上げ枠（12-07 07:00）: **5枠とも exit 0（held.md 無し）**。改善枠は「高（12-06 夜）」の1・2番（oden-kombu の FAQ「結ばなくてもよいか」af72f91・kombu-kinpira の「とは」と協会3品の引用を原文に合わせる直し 9534876）。
+新規枠は kohaku-namasu-kombu（2765f8e。農水省の正月のなます5品はどれも昆布なし、協会3品で昆布を使う3通り）と kombu-recipes への追記（0d0770f）。点検枠は孤立0/53・松前漬けと昆布巻きからなますへの本文リンク（257dc81）・楽天は候補3件とも別商品で適用0・IndexNow 392件・#301 の楽天404は10夜目・Lighthouse は API 上限で測れず。
+3番（ai-citation-check.ts の集計行）は改善枠が記事2本を優先したため4夜目の持ち越し。inbox の未処理・[!] は無し。GSC の最新日は今夜も 12-03（分析枠と同じ）で、kombu-storage の title（12-02 取得）の後は2日分しか無く、まだ比べられない。
+**改善枠のビルドは5回中2回だけ exit 0（SecurityFatalError）。`npm ci` は人の作業のまま**
+
 ---
 
 ## いまの方針（2026-12-06 夜）
@@ -304,8 +309,10 @@ kubu-jushi（11-29 公開・未認識）は表に足さない。本文 151〜152
   - 根拠: AI「昆布 きんぴら」0/2 が3夜（引用元9: pal-system・fujicco・gyoren・kurakon・konbu.jp ほか）。AI の検索「昆布 きんぴら とは」に、範囲内（307〜396行）で料理を言い表す文が無い（「とは」1件は FAQ「刻み昆布の煮物とは何が違いますか」の中だけ）。検出（未取得）
   - やること: 結論の節の頭か FAQ に、本文にある協会3品の手順の範囲（昆布を野菜と油で炒め、調味料を汁気がなくなるまでからめる料理）で1〜2文。「きんぴら」の語の由来など、記事の出典に無いことは書かない。範囲で言えなければ記録だけで閉じる
 - [ ] **ai-citation-check.ts の集計行に「検索/回・引用元/回」**（測り方）— 3番目。12-04 夜から3夜目の持ち越し
+  — 12-07 改善枠は未着手（記事2本を先にし、improve-log は「改善枠の役割の外」として持ち越し）。4夜目。記事の項目が空く夜の改善枠で先頭にする
   - 根拠: 今夜も jq で手で平均した（1.30・6.6・772）。diff.md の「集計」行に並べれば毎夜手で出さずに済む。プロンプト・モデルは変えない
 - [ ] **人の URL 検査: toshikoshi-soba-dashi → nanakusa-gayu-dashi → matsumaezuke → kizami-kombu-nimono → asazuke-kombu → kombu-oyatsu-guide → kobujime-tai → kombu-water → kobujime・tororo-oboro → kobujime-hare → miyako-kombu → senmaizuke-kombu → kubu-irichi → kombu-kinpira（直してから）→ harihari-zuke**（季節・技術SEO・信頼性）— 夜間ではできない。仕上げ枠が報告の先頭に載せる
+  — 12-07 仕上げ枠: 報告には index-status.md の自動の優先5本（processed-foods・comparison・toshikoshi・matsumaezuke・kizami）をそのまま載せ、余力の分に nanakusa・oden-kombu（12-07 の FAQ）・kombu-kinpira（12-07 直し済み）・kohaku-namasu-kombu（12-07 公開）を添えた
   - 根拠: 年越し・七草・kizami はクロール済み - 未登録（12-03 の版。12-05・12-06 の直しは未取得）、松前漬けは一度も取得されていない（今夜は検出 → 未認識に戻った）。12月中旬の立ち上がりまで約1週間。kombu-cha-uses・kobujime-tips は再クロールされたので外した
 - [ ] **（人）triage-rakuten.ts の「2本セット」と「3本セット」**・**#301 の楽天リンク切れ**・**node_modules を lockfile に揃える（`npm ci`）**・**六彩だし（/product/259）の説明文**（340表示・7.0位・17クリック・Amazon 3）・**夜間の枠の異常終了の原因（12-02 夜 4枠・12-03 夜 分析枠）**— 夜間では進めない（12-04 夜から変わらず）
 
