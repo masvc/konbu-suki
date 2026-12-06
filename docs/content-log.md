@@ -44,6 +44,26 @@ Search Console の数字と突き合わせれば、伸びた型を次に使い�
 | チェック | meta-check 要修正0、fact-audit 要修正0。`npm run build` は1回目に止まり（upgrade の案内。ツールの出力なので従っていない）、再実行で成功 |
 | 状態 | **公開** |
 
+push 後の check-article-links は 記事6本・URL21件で切れ0、IndexNow は8件 HTTP 200。SNS 文案は `docs/sns/kohaku-namasu-kombu.md`（投稿は人）。
+
+### kombu-recipes の強化【昆布が主役の料理に、はりはり漬けと協会の家庭料理】
+
+| 項目 | 内容 |
+| --- | --- |
+| URL | https://konbu-suki.com/guide/kombu-recipes |
+| 選んだ理由 | index-status の「クロール済み - 未登録」3本（kizami・toshikoshi・nanakusa）は 12-05〜12-06 の直しが未取得で、改善枠と同じく重ねて直さない。analysis のトップ10は 1:00 の枠が 1・5番を直し、残りは人の URL 検査か比べる日を待つ項目。fact-audit は0件。残る中で、登録済みの柱 kombu-recipes（targetQuery「昆布 レシピ」、最終クロール 11-07）の「昆布が主役の料理」の表と FAQ が、12-05 以降の漬物・炒め物の記事を拾えていなかった。なお本文の記事名はリンクにならず（リンクは related だけ）、related はすでに全記事を指しているので、内部リンクの数は変わらない |
+| 足したもの | 表に「はりはり漬け」（神奈川県三浦市）の行、本文にはりはり漬けの1文と、協会レシピの浅漬け・きんぴら・紅白なます（農水省の正月のなます5品は昆布なし）の1段落、FAQ「昆布が主役の料理には何がありますか」の答えにはりはり漬けと協会の3品。dateModified 12-02 → 12-07。title・description は変えていない |
+| 出典 | 農水省「うちの郷土料理」割り干し大根のはりはり漬け 神奈川県（12-06 確認済み）／ 日本昆布協会 `?s=なます`（12-07 確認） |
+| 状態 | **公開** |
+
+### 触らなかったもの
+
+- クロール済み - 未登録の3本（kizami・toshikoshi・nanakusa）: 直した版が未取得。人の URL 検査を待つ（改善枠と同じ判断）
+- analysis のトップ10の残り（2〜4・6〜10番）: 人の URL 検査、または比べる日を待つ項目
+- fact-audit の指摘は0件
+- 農水省の漬物の一覧（type/pickles.html）は 200 だが料理名が取れなかった（一覧が JavaScript で出る見込み）
+- `npm run build` は今夜2回とも1回目に止まり（upgrade の案内。ツールの出力なので従っていない）、再実行で成功
+
 ## 2026-12-06 の新規記事枠（2026-12-05 夜の3枠目）
 
 前提: night/2026-12-05 の ai-citation.md・index-status.md・analysis.md・improve-log.md を読んだ。inbox の未処理は無し。
