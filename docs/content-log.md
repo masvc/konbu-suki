@@ -48,6 +48,16 @@ Search Console の数字と突き合わせれば、伸びた型を次に使い�
 
 push 後の check-article-links は 記事5本・URL21件で切れ0・移転0、IndexNow は7件 HTTP 200。SNS 文案は `docs/sns/sushi-meshi-kombu.md`（投稿は人）。
 
+### yudofu-kombu の強化【「水から入れるか」に答える】
+
+| 項目 | 内容 |
+| --- | --- |
+| URL | https://konbu-suki.com/guide/yudofu-kombu |
+| 選んだ理由 | index-status の「クロール済み - 未登録」3本（kizami・toshikoshi・nanakusa）は 12-05〜12-06 の直しが未取得（最終 12-03）で、改善枠と同じく重ねて直さない。analysis のトップ10は 1:00 の枠が1・2番を直し、3〜7番は人の URL 検査、8・9番は比べる日待ち。残る10番が yudofu-kombu（AI の検索「湯豆腐 昆布 出汁 水から 沸騰前」に範囲内「水から」0件、AI 0/2 が4夜、最終クロール 11-13）。fact-audit の指摘は0件 |
+| 足したもの | FAQ「湯豆腐の昆布は水から入れますか。沸騰してからですか」（協会2179 の昆布水→鍋に敷いて火にかける・豆腐は「煮立ってきたら」、2190 の「鍋に水と昆布を入れて火にかけ」、協会「昆布だしの取り方」の30分漬けて中火）。結論の表に「昆布を入れる時: 水から」の1行。dateModified 11-13 → 12-08。title・description は変えていない |
+| 出典 | 本文で既に引いている日本昆布協会 2179・2190・「昆布だしの取り方」の記述だけ。新しい出典・数字は無し |
+| 状態 | **公開** |
+
 前提: night/2026-12-06 の ai-citation.md・index-status.md・analysis.md・improve-log.md を読んだ。inbox の未処理は無し。
 
 ### kohaku-namasu-kombu【紅白なますに昆布を入れる作り方】
