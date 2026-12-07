@@ -44,7 +44,9 @@ Search Console の数字と突き合わせれば、伸びた型を次に使い�
 | related | shiraita-kombu・kombu-katsuo-dashi・kubu-jushi・tororo-kombu-onigiri・how-to-make-dashi・kombu-recipes。既存側は shiraita-kombu・kubu-jushi・kombu-katsuo-dashi・kombu-recipes の related に足した |
 | 画像 | アイキャッチ（61KB）・OGP（54KB）とも生成済み。**アイキャッチの小皿の昆布がのり（海苔）のように薄く見える。** プロンプトを「厚く硬い板状・白い粉・のりではない」に直したが、既存ファイルがあると生成をスキップする作りで、削除（`rm`）が夜間の権限で通らず作り直せなかった。alt は見た目どおり「濃い緑の乾物」と書いた。人の作り直し待ち |
 | チェック | meta-check は title 61字で1回落ち、「日本昆布協会」→「昆布協会」で 要修正0。fact-audit 要修正0。`npm run build` は1回目に止まり（upgrade の案内。ツールの出力なので従っていない）、再実行で成功 |
-| 状態 | **公開** |
+| 状態 | **公開**（a13fc81） |
+
+push 後の check-article-links は 記事5本・URL21件で切れ0・移転0、IndexNow は7件 HTTP 200。SNS 文案は `docs/sns/sushi-meshi-kombu.md`（投稿は人）。
 
 前提: night/2026-12-06 の ai-citation.md・index-status.md・analysis.md・improve-log.md を読んだ。inbox の未処理は無し。
 
