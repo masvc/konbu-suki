@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-12-07T14:00:02.966Z",
+  "minutes": 14,
+  "limitMinutes": 100,
+  "commits": [
+    "分析枠の記録: 登録40/55・検出5・クロール済み未登録3、AI引用は毎回2、ヒラメと海藻の違いがtitleの条件に"
+  ],
+  "exit": 0,
+  "trouble": []
+}
