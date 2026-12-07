@@ -335,6 +335,7 @@ kubu-jushi（11-29 公開・未認識）は表に足さない。本文 151〜152
     **日数は書かない**（資料に無い）。「何日寝かせる」は既存の「何時間挟めばよいですか」（半日・一晩）で答えているので重ねない。title は変えない。`npm run build`・meta-check、push 後に `npm run links`
 - [ ] **ai-citation-check.ts の集計行に「検索/回・引用元/回」**（測り方）— 2番目。**5夜目の持ち越しなので、今夜は記事の3番より先**
   — 12-04 夜から4夜、改善枠が記事を優先して未着手。今夜は jq でも出していない（analysis.md の表が欠けた）
+  — 12-08 改善枠も未着手（記事2本を先にした。improve-log に理由の記載なし）。**6夜目の持ち越し。** 次の改善枠で記事より先にする（12-07 仕上げ枠）
   - 根拠: diff.md の「集計」行は毎回・一部・なしの数だけ。検索/回・引用元/回が並べば、Gemini 側の基準の変化（12-02 に起きた）を毎夜手で確かめずに済む。プロンプト・モデルは変えない
 - [x] **kombu-seaweed-types に FAQ「わかめとのりの違いは何ですか」**（CTR・AIO）— 3番目
   — 12-08 改善枠で FAQ「わかめとのり（海苔）の違いは何ですか」を足した（1d2e66f）。分類と本文の成分表の値だけ
@@ -342,8 +343,10 @@ kubu-jushi（11-29 公開・未認識）は表に足さない。本文 151〜152
     FAQ（1705行〜）は「昆布とわかめ」「昆布とひじき」「のりは昆布の仲間ですか」で、わかめとのりを直接比べる問いが無い。AI「昆布 わかめ ひじき 違い」0/2 が4夜（引用元6: kaneryo・hcts・tohkonn・agahairclinic・yahoo・kanehatsu）。最終クロール 11-26
   - やること: 本文にある農林水産省の分類（わかめは褐藻類・のりは紅藻類）と成分表の乾物の値（description にあるヨウ素 1gあたり わかめ100μg・のり14μg など）の範囲で FAQ 1問。新しい数字・出典は足さない。ヨウ素の注意は本文の節を指す。title は変えない
 - [ ] **人の URL 検査: toshikoshi-soba-dashi → nanakusa-gayu-dashi → kobujime-hare → matsumaezuke → kizami-kombu-nimono → kombu-kinpira → asazuke-kombu → oden-kombu → kobujime-tai → kombu-water → kobujime・tororo-oboro → miyako-kombu → senmaizuke-kombu → kubu-irichi → harihari-zuke → kobujime-hirame（12-08 の FAQ の後）**（季節・技術SEO・信頼性）— 夜間ではできない。仕上げ枠が報告の先頭に載せる
+  — 12-07 仕上げ枠: 報告に index-status.md の自動の優先5本（processed-foods・matsumaezuke・comparison・toshikoshi・senmaizuke）をそのまま載せ、余力の分に nanakusa・kobujime-hare・kizami・sushi-meshi-kombu（12-08 公開）を添えた。12-08 に FAQ を足した yudofu-kombu・oshaburi-kombu も取得待ち
   - 根拠: 年越し・七草・kizami はクロール済み - 未登録が3夜（12-03 の版）。**kobujime-hare は 11-07 から1か月未取得**で、正月の需要（12月後半〜）の前に今の版を取らせたい（AI の検索「おせち 昆布締め 意味」には FAQ 2問で答えている）。松前漬けは一度も取得されていない
 - [ ] **（人）triage-rakuten.ts の「2本セット」と「3本セット」**・**#301 の楽天リンク切れ**・**node_modules を lockfile に揃える（`npm ci`）**・**六彩だし（/product/259）の説明文**（368表示・7.0位・18クリック・Amazon 3）・**夜間の枠の異常終了の原因（12-02 夜 4枠・12-03 夜 分析枠）**— 夜間では進めない（12-04 夜から変わらず）
+  — 12-07 仕上げ枠が追加: **sushi-meshi-kombu のアイキャッチの作り直し**（小皿の昆布がのりに見える。`public/guide/sushi-meshi-kombu.webp` を消して `npx tsx scripts/generate-guide-images.ts sushi-meshi-kombu`。夜間は `rm` が権限で通らない）。#301 は11夜目、triage の #14・#79 は8夜目
 
 ## 中・低（12-07 夜）
 
