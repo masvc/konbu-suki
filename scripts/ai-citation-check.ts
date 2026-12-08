@@ -20,6 +20,9 @@
  * 費用について: Gemini API は利用額を API から取れない。1回ごとの
  * トークン数（usageMetadata）と呼び出し回数を残すので、料金表と突き合わせる。
  * 残高切れ（402）や上限（429）は理由として記録する。
+ *
+ * 所要時間: 54語・2回取りで約20分（2026-12-08）。Bash の背景実行の既定の上限（10分）
+ * では途中で止められ、ファイルが書かれない。背景で回すときは timeout を40分ほどに延ばす。
  */
 import "dotenv/config";
 import { mkdirSync, writeFileSync } from "node:fs";

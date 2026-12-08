@@ -28,8 +28,44 @@ import path from "node:path";
 
 const NIGHT_ROOT = path.resolve(__dirname, "..", "..", "docs", "night");
 
-type Run = { cited: boolean; citedUrls?: string[] };
-type Row = { slugs: string[]; keyword: string; cited: boolean; citedUrls?: string[]; runs?: Run[] };
+type Run = {
+  cited: boolean;
+  citedUrls?: string[];
+  domains?: string[];
+  searchQueries?: string[];
+  tokens?: number;
+  error?: string;
+};
+type Row = Run & { slugs: string[]; keyword: string; runs?: Run[] };
+
+/**
+ * 1回あたりの検索クエリ数・引用元の数と、トークンの合計。
+ * 2026-12-02 に Gemini 側で検索が約4回 → 約1.3回、引用元が約11 → 約7 に減った
+ * （モデル指定は同じ）。引用の増減が測り方の側の変化かを毎夜見分けるため、
+ * 分析枠が jq で手計算していたものをここで出す。取得失敗の回は分母に入れない。
+ */
+function measureOf(rows: Row[]): { calls: number; searches: number; sources: number; tokens: number } {
+  let calls = 0;
+  let queries = 0;
+  let domains = 0;
+  let tokens = 0;
+  for (const row of rows) {
+    tokens += row.tokens ?? 0; // 行の tokens は全回の合計
+    const runs: Run[] = row.runs?.length ? row.runs : [row];
+    for (const r of runs) {
+      if (r.error) continue;
+      calls++;
+      queries += r.searchQueries?.length ?? 0;
+      domains += r.domains?.length ?? 0;
+    }
+  }
+  return {
+    calls,
+    searches: calls ? queries / calls : 0,
+    sources: calls ? domains / calls : 0,
+    tokens,
+  };
+}
 type Cell = { hit: number; total: number; offTarget: boolean };
 
 const isTarget = (url: string, slugs: string[]) =>
@@ -58,9 +94,11 @@ export function citationDiffMarkdown(lastNight: string, nights = 4): string | nu
   if (dates.length === 0) return null;
 
   const table = new Map<string, Map<string, Cell>>();
+  const measure = new Map<string, ReturnType<typeof measureOf>>();
   const slugsOf = new Map<string, string[]>();
   for (const d of dates) {
     const rows = JSON.parse(readFileSync(path.join(NIGHT_ROOT, d, "ai-citation.json"), "utf8")) as Row[];
+    measure.set(d, measureOf(rows));
     const m = new Map<string, Cell>();
     for (const row of rows) {
       m.set(row.keyword, cellOf(row));
@@ -104,6 +142,16 @@ export function citationDiffMarkdown(lastNight: string, nights = 4): string | nu
     return `${d.slice(5)} 毎回${f}・一部${cells.length - f - n}・なし${n}`;
   });
   lines.push(`集計: ${summary.join(" / ")}`, "");
+  const scale = dates.map((d) => {
+    const m = measure.get(d)!;
+    return `${d.slice(5)} 検索/回 ${m.searches.toFixed(2)}・引用元/回 ${m.sources.toFixed(1)}・トークン ${m.tokens.toLocaleString()}（${m.calls}回）`;
+  });
+  lines.push(
+    `測り方: ${scale.join(" / ")}`,
+    "",
+    "検索/回・引用元/回が夜ごとに大きく動いたら、引用の増減は Gemini 側の変化を疑う（12-02 に 約4 → 約1.3 回・約11 → 約7 に減った）。",
+    "",
+  );
 
   const listOf = (title: string, pick: (k: string) => boolean) => {
     const ks = keywords.filter(pick);
