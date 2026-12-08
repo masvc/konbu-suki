@@ -145,6 +145,13 @@ AI引用は **1回目 13/44、毎回引用7・一部だけ8・引用なし29**�
 3番（ai-citation-check.ts の集計行）は改善枠が記事2本を優先したため4夜目の持ち越し。inbox の未処理・[!] は無し。GSC の最新日は今夜も 12-03（分析枠と同じ）で、kombu-storage の title（12-02 取得）の後は2日分しか無く、まだ比べられない。
 **改善枠のビルドは5回中2回だけ exit 0（SecurityFatalError）。`npm ci` は人の作業のまま**
 
+12-07 夜の仕上げ枠（12-08 07:00）: 5枠とも exit 0（held.md 無し）。報告は docs/night/2026-12-07/report.md
+
+12-08 夜の仕上げ枠（12-09 07:00）: 分析・改善・新規は exit 0。改善枠は「高（12-08 夜）」の1〜3番をすべて済ませた（集計行 1ec1547・すし飯の「なぜ昆布」1ed5705・なますの「なぜ昆布」3282dbe）。
+新規枠は sujime-kombu（f02be27。酢じめの魚に昆布を入れる）と、白板昆布・すし飯の昆布へのアニサキスの注意（39730b0・95a71b8）。点検枠は孤立0/55・sujime-kombu の related に柱（e990a70）。
+**本番（Amplify）が 12-09 01:02 以降のコミットを1つも反映していない**（点検枠が見つけ、仕上げ枠が 07:00 すぎに web-fetch で確かめ直した: sujime-kombu は 404、すし飯の昆布にアニサキスの注意が無い）。IndexNow は点検枠が保留。
+点検枠は途中で作業ディレクトリが読めなくなり、楽天の振り分け・適用（0件）と記録のコミットができなかった。記録（maintain.md・lighthouse.md・held.md）は 07:00 の stash@{0} から仕上げ枠が書き戻した。inbox の未処理・[!] は無し
+
 ---
 
 ## いまの方針（2026-12-08 夜）
@@ -366,6 +373,10 @@ kubu-jushi（11-29 公開・未認識）は表に足さない。本文 151〜152
   — 12-09 改善枠（3282dbe）: 協会3品とも理由の記載なしと明記、言えるのはグルタミン酸まで。地域は農水省5品に昆布入りが無いことで答えた。結論の節・早見表2行・FAQ
   - 根拠: AI「なます 昆布」0/2 が2夜（12-07 登録）。**AI の検索「なます 昆布 入れる 理由 地域」に範囲内（196〜307行）「理由」0件**（地域＝農水省の5品の県名、郷土料理は答えている）。引用元8（kombu.or.jp・kurashiru・sirogohan ほか）。正月の記事で需要は12月後半
   - やること: 記事にある「定番のなます5品には昆布が入らない」事実と、協会の3品（2176・2077・1915）の原文に理由の記載があればその範囲、無ければ協会のうま味の資料の事実だけ。理由の記載が無いことはそのまま書く。味の断定はしない
+- [ ] **（人・最優先）本番（Amplify）の反映が 12-09 01:02 以降止まっている**（信頼性・技術SEO）— 12-09 仕上げ枠が足した
+  - 根拠: `/guide/sujime-kombu`（03:05 公開）が本番で 404。sushi-meshi-kombu は「2026-12-08 更新」の版で、なぜ昆布（1ed5705）もアニサキスの注意（95a71b8）も出ていない。kohaku-namasu-kombu の 3282dbe も無い。origin/main は e990a70 まで push 済み
+  - **健康・安全の注意（白板昆布・すし飯のアニサキス）が本番に出ていない**ので、ほかの何より先。Amplify のビルドの状態とログを人が見る。反映を確かめたら `npx tsx scripts/indexnow.ts --all`
+  - 反映されるまで、夜間の各枠は「push した＝公開された」と数えない。点検枠は本番の 200 と本文を web-fetch で確かめてから IndexNow を回す
 - [ ] **人の URL 検査: toshikoshi-soba-dashi → nanakusa-gayu-dashi → kobujime-hare → matsumaezuke → kizami-kombu-nimono → kombu-kinpira → hirame・seaweed-types・oshaburi・yudofu（12-08 の FAQ）→ oden-kombu → asazuke-kombu → kobujime・tororo-oboro → kombu-water → miyako-kombu → senmaizuke-kombu → kubu-irichi → processed-foods・comparison**（季節・技術SEO・信頼性）— 夜間ではできない。仕上げ枠が報告の先頭に載せる
   - 根拠: 年越し・七草・kizami はクロール済み - 未登録が4夜（12-03 の版）。年越しの需要は12月中旬〜31日で残り約1週間。kobujime-hare は 11-07 から未取得。同じく止まっていた kobujime-tai は 12-08 に再クロールされた
 - [ ] **（人）triage-rakuten.ts の「2本セット」と「3本セット」**・**#301 の楽天リンク切れ**・**node_modules を lockfile に揃える（`npm ci`）**・**六彩だし（/product/259）の説明文**（398表示・7.0位・19クリック・Amazon 3）・**夜間の枠の異常終了の原因（12-02 夜 4枠・12-03 夜 分析枠）**・**sushi-meshi-kombu のアイキャッチの作り直し**— 夜間では進めない（12-04 夜から変わらず）
@@ -1440,6 +1451,11 @@ kubu-jushi（11-29 公開・未認識）は表に足さない。本文 151〜152
   - 商品315件のうち rating は41件（13%）、reviewCount 0件、weight 0件。順位も単価比較も付けられない
 
 ## 人の判断が要る（夜間では進めない）
+
+- [ ] **本番（Amplify）の反映が 12-09 01:02 以降止まっている。ビルドの状態とログを見る。**（12-09 仕上げ枠が足した。詳細は docs/night/2026-12-08/held.md）
+  sujime-kombu が本番で 404、白板昆布・すし飯の昆布のアニサキスの注意が本番に出ていない。反映を確かめたら `npx tsx scripts/indexnow.ts --all`
+- [ ] **楽天の切れたリンクが3件に増えた（#301 に加えて sunflowerjapan の2件、どれも404）。** 外すには `scripts/check-affiliate-links.ts --write`（DB 書き込み）。12-09 点検枠
+- [ ] **`git stash list` に 12-08 夜の2件が増えた**（maintain・wrapup の前）。wrapup の分は仕上げ枠が docs を書き戻した。残りは一時スクリプト（`scripts/tmp-anisakis-scan.ts`・`scripts/tmp-count-related.ts`）だけなので消してよい
 
 - [ ] **塩昆布のかさ（5g・10g が大さじ・小さじで何杯か）を人が実測して、写真つきで shiokombu-guide に載せるか。**（12-08 夜に足した）
   GSC で「塩昆布5グラム どれくらい」27・8.5位、「10g どれくらい」23・8.2位、「10gはどのくらい」12 ほか、**量の問いが7日で約90表示・7〜10位**（記事の7日 435表示の約2割）。
