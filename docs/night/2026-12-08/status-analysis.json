@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-12-08T14:00:05.381Z",
+  "minutes": 25,
+  "limitMinutes": 100,
+  "commits": [
+    "分析枠の記録: 登録42/56・クロール済み未登録3（4夜同じ）・AI引用 毎回4、すし飯となますの「理由」が未回答"
+  ],
+  "exit": 0,
+  "trouble": []
+}
