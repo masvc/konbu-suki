@@ -72,6 +72,15 @@ push 後の check-article-links は 記事4本・URL13件で切れ0・移転0、
 
 `scripts/tmp-anisakis-scan.ts`（上の洗い出しに使った一時ファイル）は `rm` が夜間の権限で通らず残っている。コミットしていない。人が消す。
 
+push 後の check-article-links は URL4件で切れ0、IndexNow は3件 HTTP 200（shiraita・sushi-meshi を含む）。
+
+### 触らなかったもの
+
+- クロール済み - 未登録の3本（kizami・toshikoshi・nanakusa）: 12-04〜12-06 の直しが未取得（最終 12-03）。人の URL 検査を待つ（改善枠と同じ判断）
+- analysis のトップ10: 1・2番は 1:00 の枠が済ませた。3〜6番は人の URL 検査、7〜10番は比べる日を待つ項目
+- fact-audit の指摘は0件
+- AI の検索クエリ（12-08）で、登録済み記事が答えていない問いを当てたが、yudofu「理由 役割」・tororo-onigiri「特徴 地域」・kombu-kinpira「とは」はどれも本文と FAQ で答え済みだった
+
 
 前提: night/2026-12-07 の ai-citation.md・index-status.md・analysis.md・improve-log.md を読んだ。inbox の未処理は無し。
 
