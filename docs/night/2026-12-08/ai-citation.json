@@ -1,0 +1,3066 @@
+[
+  {
+    "slugs": [
+      "sushi-meshi-kombu"
+    ],
+    "keyword": "酢飯 昆布",
+    "cited": false,
+    "domains": [
+      "yahoo.co.jp",
+      "note.com",
+      "sekaigohan.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "酢飯 昆布 役割 理由"
+    ],
+    "tokens": 1234,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "yahoo.co.jp",
+          "note.com",
+          "sekaigohan.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "酢飯 昆布 役割 理由"
+        ],
+        "tokens": 597
+      },
+      {
+        "cited": false,
+        "domains": [
+          "sushi-kaneki.co.jp",
+          "impress.co.jp",
+          "yahoo.co.jp",
+          "note.com",
+          "sumeshiya.com",
+          "serai.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "酢飯 昆布 役割 理由"
+        ],
+        "tokens": 637
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kohaku-namasu-kombu"
+    ],
+    "keyword": "なます 昆布",
+    "cited": false,
+    "domains": [
+      "oishi-kenko.com",
+      "shoki-bai.co.jp",
+      "kombu.or.jp",
+      "kurashiru.com",
+      "youtube.com",
+      "rakuten.co.jp",
+      "sirogohan.com",
+      "tokyo-gas.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布なます 郷土料理",
+      "なます 昆布"
+    ],
+    "tokens": 1367,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "oishi-kenko.com",
+          "shoki-bai.co.jp",
+          "kombu.or.jp",
+          "kurashiru.com",
+          "youtube.com",
+          "rakuten.co.jp",
+          "sirogohan.com",
+          "tokyo-gas.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布なます 郷土料理",
+          "なます 昆布"
+        ],
+        "tokens": 673
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kewpie.co.jp",
+          "shoki-bai.co.jp",
+          "kombu.or.jp",
+          "oishi-kenko.com",
+          "youtube.com",
+          "oisix.com",
+          "tokyo-gas.co.jp",
+          "dinos.co.jp",
+          "kikkoman.co.jp",
+          "mi-journey.jp",
+          "mayukitchen.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "なます 昆布",
+          "なます 昆布 入れる 理由 地域"
+        ],
+        "tokens": 694
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "harihari-zuke"
+    ],
+    "keyword": "はりはり漬け 昆布",
+    "cited": true,
+    "domains": [
+      "konbu-suki.com",
+      "maff.go.jp",
+      "maruten-shop.com",
+      "ajinomoto.co.jp",
+      "kikkoman.co.jp",
+      "kurakon.jp",
+      "youtube.com"
+    ],
+    "citedUrls": [
+      "https://www.konbu-suki.com/guide/harihari-zuke"
+    ],
+    "searchQueries": [
+      "はりはり漬け とは 昆布",
+      "はりはり漬け 昆布"
+    ],
+    "tokens": 1232,
+    "runs": [
+      {
+        "cited": true,
+        "domains": [
+          "konbu-suki.com",
+          "maff.go.jp",
+          "maruten-shop.com",
+          "ajinomoto.co.jp",
+          "kikkoman.co.jp",
+          "kurakon.jp",
+          "youtube.com"
+        ],
+        "citedUrls": [
+          "https://www.konbu-suki.com/guide/harihari-zuke"
+        ],
+        "searchQueries": [
+          "はりはり漬け とは 昆布",
+          "はりはり漬け 昆布"
+        ],
+        "tokens": 561
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kurakon.jp",
+          "mayukitchen.com",
+          "kikkoman.co.jp",
+          "youtube.com",
+          "delishkitchen.tv"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "はりはり漬け 昆布"
+        ],
+        "tokens": 671
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "asazuke-kombu"
+    ],
+    "keyword": "浅漬け 昆布",
+    "cited": false,
+    "domains": [
+      "kurakon.jp",
+      "youtube.com",
+      "shikabe-tara.com",
+      "houkon.co.jp",
+      "da-shi.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "浅漬け 昆布 使い方 コツ"
+    ],
+    "tokens": 1235,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kurakon.jp",
+          "youtube.com",
+          "shikabe-tara.com",
+          "houkon.co.jp",
+          "da-shi.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "浅漬け 昆布 使い方 コツ"
+        ],
+        "tokens": 555
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kurakon.jp",
+          "kagome.co.jp",
+          "da-shi.jp",
+          "youtube.com",
+          "ebarafoods.com",
+          "tomoechan.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "浅漬け 昆布 使い方 コツ"
+        ],
+        "tokens": 680
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-kinpira"
+    ],
+    "keyword": "昆布 きんぴら",
+    "cited": false,
+    "domains": [
+      "gyoren.or.jp",
+      "pal-system.co.jp",
+      "youtube.com",
+      "ameblo.jp",
+      "yutori.co.jp",
+      "kurakon.jp",
+      "fujicco.co.jp",
+      "kombu.co.jp",
+      "belluna-gourmet.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 きんぴら とは",
+      "昆布のきんぴら レシピ 特徴"
+    ],
+    "tokens": 1486,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "gyoren.or.jp",
+          "pal-system.co.jp",
+          "youtube.com",
+          "ameblo.jp",
+          "yutori.co.jp",
+          "kurakon.jp",
+          "fujicco.co.jp",
+          "kombu.co.jp",
+          "belluna-gourmet.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 きんぴら とは",
+          "昆布のきんぴら レシピ 特徴"
+        ],
+        "tokens": 714
+      },
+      {
+        "cited": false,
+        "domains": [
+          "youtube.com",
+          "oishi-kenko.com",
+          "kurakon.jp",
+          "yutori.co.jp",
+          "ameblo.jp",
+          "pal-system.co.jp",
+          "gyoren.or.jp",
+          "fujicco.co.jp",
+          "takumi-shokutaku.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 きんぴら",
+          "昆布のきんぴら レシピ 特徴"
+        ],
+        "tokens": 772
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kizami-kombu-nimono"
+    ],
+    "keyword": "刻み昆布 煮物",
+    "cited": false,
+    "domains": [
+      "youtube.com",
+      "kurakon.jp",
+      "yutori.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "刻み昆布 煮物 定番 レシピ コツ"
+    ],
+    "tokens": 1535,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "youtube.com",
+          "kurakon.jp",
+          "yutori.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "刻み昆布 煮物 定番 レシピ コツ"
+        ],
+        "tokens": 716
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kikkoman.co.jp",
+          "youtube.com",
+          "yutori.co.jp",
+          "delishkitchen.tv",
+          "ajinomoto.co.jp",
+          "kurakon.jp",
+          "kombu.or.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "刻み昆布 煮物 レシピ ココツ 定番"
+        ],
+        "tokens": 819
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "tororo-kombu-onigiri"
+    ],
+    "keyword": "とろろ昆布 おにぎり",
+    "cited": false,
+    "domains": [
+      "maff.go.jp",
+      "maikon.tv",
+      "kyoudo-ryouri.com",
+      "air-nifty.com",
+      "orangepage.net"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "とろろ昆布 おにぎり 特徴 地域"
+    ],
+    "tokens": 1455,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "maff.go.jp",
+          "maikon.tv",
+          "kyoudo-ryouri.com",
+          "air-nifty.com",
+          "orangepage.net"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "とろろ昆布 おにぎり 特徴 地域"
+        ],
+        "tokens": 676
+      },
+      {
+        "cited": false,
+        "domains": [
+          "maff.go.jp",
+          "maikon.tv",
+          "orangepage.net",
+          "hosp.jp",
+          "kyoudo-ryouri.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "とろろ昆布 おにぎり 特徴 地域"
+        ],
+        "tokens": 779
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kubu-jushi"
+    ],
+    "keyword": "クーブジューシー",
+    "cited": true,
+    "domains": [
+      "schoolweb.ne.jp",
+      "konbu-suki.com",
+      "d-department.com",
+      "numazu-szo.ed.jp",
+      "city.uruma.okinawa.jp",
+      "kurakon.jp"
+    ],
+    "citedUrls": [
+      "https://www.konbu-suki.com/guide/kubu-jushi"
+    ],
+    "searchQueries": [
+      "クーブジューシー とは"
+    ],
+    "tokens": 1046,
+    "runs": [
+      {
+        "cited": true,
+        "domains": [
+          "schoolweb.ne.jp",
+          "konbu-suki.com",
+          "d-department.com",
+          "numazu-szo.ed.jp",
+          "city.uruma.okinawa.jp",
+          "kurakon.jp"
+        ],
+        "citedUrls": [
+          "https://www.konbu-suki.com/guide/kubu-jushi"
+        ],
+        "searchQueries": [
+          "クーブジューシー とは"
+        ],
+        "tokens": 465
+      },
+      {
+        "cited": true,
+        "domains": [
+          "odashi.co.jp",
+          "d-department.com",
+          "numazu-szo.ed.jp",
+          "maff.go.jp",
+          "konbu-suki.com",
+          "gyoren.or.jp",
+          "kurakon.jp"
+        ],
+        "citedUrls": [
+          "https://www.konbu-suki.com/guide/kubu-jushi"
+        ],
+        "searchQueries": [
+          "クーブジューシー とは",
+          "クーブジューシー 特徴"
+        ],
+        "tokens": 581
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "shiraita-kombu"
+    ],
+    "keyword": "白板昆布",
+    "cited": false,
+    "domains": [
+      "kyokonbu.jp",
+      "yahoo.co.jp",
+      "hanazushi.com",
+      "fujimotokanbutsu.jp",
+      "sabasusi-asahiya.com",
+      "tsukiji.or.jp",
+      "tukijisuitakonbu.com",
+      "rakuten.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "白板昆布 とは"
+    ],
+    "tokens": 1133,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kyokonbu.jp",
+          "yahoo.co.jp",
+          "hanazushi.com",
+          "fujimotokanbutsu.jp",
+          "sabasusi-asahiya.com",
+          "tsukiji.or.jp",
+          "tukijisuitakonbu.com",
+          "rakuten.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "白板昆布 とは"
+        ],
+        "tokens": 553
+      },
+      {
+        "cited": false,
+        "domains": [
+          "shop-pro.jp",
+          "fujimotokanbutsu.jp",
+          "suisankai.or.jp",
+          "sabasusi-asahiya.com",
+          "kyokonbu.jp",
+          "hanazushi.com",
+          "tsukiji.or.jp",
+          "rakuten.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "白板昆布 とは"
+        ],
+        "tokens": 580
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "senmaizuke-kombu"
+    ],
+    "keyword": "千枚漬け 作り方",
+    "cited": false,
+    "domains": [
+      "maff.go.jp",
+      "delishkitchen.tv",
+      "ginmoku.com",
+      "mizkan.co.jp",
+      "fujishokuhin.jp",
+      "michinoeki-yonezawa.jp",
+      "youtube.com",
+      "pokapokabiyori.net",
+      "kurhaus.jp",
+      "teshikomi.jp",
+      "111princesstreet.co.uk"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "千枚漬け 自宅 レシピ 黄金比",
+      "千枚漬け 作り方 要点"
+    ],
+    "tokens": 1712,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "maff.go.jp",
+          "delishkitchen.tv",
+          "ginmoku.com",
+          "mizkan.co.jp",
+          "fujishokuhin.jp",
+          "michinoeki-yonezawa.jp",
+          "youtube.com",
+          "pokapokabiyori.net",
+          "kurhaus.jp",
+          "teshikomi.jp",
+          "111princesstreet.co.uk"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "千枚漬け 自宅 レシピ 黄金比",
+          "千枚漬け 作り方 要点"
+        ],
+        "tokens": 863
+      },
+      {
+        "cited": false,
+        "domains": [
+          "delishkitchen.tv",
+          "ginmoku.com",
+          "michinoeki-yonezawa.jp",
+          "pokapokabiyori.net",
+          "pal-system.co.jp",
+          "111princesstreet.co.uk",
+          "mizkan.co.jp",
+          "youtube.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "千枚漬け 作り方 要点",
+          "千枚漬け 簡単 レシピ 黄金比"
+        ],
+        "tokens": 849
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kubu-irichi"
+    ],
+    "keyword": "クーブイリチー 作り方",
+    "cited": false,
+    "domains": [
+      "okiham.co.jp",
+      "maff.go.jp",
+      "nissui.co.jp",
+      "orionbeer.co.jp",
+      "youtube.com",
+      "delishkitchen.tv",
+      "hagoromofoods.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "クーブイリチー 作り方"
+    ],
+    "tokens": 1694,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "okiham.co.jp",
+          "maff.go.jp",
+          "nissui.co.jp",
+          "orionbeer.co.jp",
+          "youtube.com",
+          "delishkitchen.tv",
+          "hagoromofoods.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "クーブイリチー 作り方"
+        ],
+        "tokens": 906
+      },
+      {
+        "cited": false,
+        "domains": [
+          "nissui.co.jp",
+          "kodomo-meal.jp",
+          "location-research.co.jp",
+          "okiham.co.jp",
+          "orionbeer.co.jp",
+          "maff.go.jp",
+          "youtube.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "クーブイリチー レシピ 定番",
+          "クーブイリチー 作り方 要点"
+        ],
+        "tokens": 788
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "matsumaezuke"
+    ],
+    "keyword": "松前漬け 作り方",
+    "cited": false,
+    "domains": [
+      "kyounoryouri.jp",
+      "kagome.co.jp",
+      "kikkoman.co.jp",
+      "youtube.com",
+      "delishkitchen.tv",
+      "kurashiru.com",
+      "rfc.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "松前漬け 作り方 基本 簡単"
+    ],
+    "tokens": 1659,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kyounoryouri.jp",
+          "kagome.co.jp",
+          "kikkoman.co.jp",
+          "youtube.com",
+          "delishkitchen.tv",
+          "kurashiru.com",
+          "rfc.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "松前漬け 作り方 基本 簡単"
+        ],
+        "tokens": 905
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kyounoryouri.jp",
+          "kikkoman.co.jp",
+          "youtube.com",
+          "ajinomoto.co.jp",
+          "seikatsuclub.coop",
+          "kagome.co.jp",
+          "maff.go.jp",
+          "rfc.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "松前漬け 作り方 基本"
+        ],
+        "tokens": 754
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "oden-kombu"
+    ],
+    "keyword": "おでん 昆布",
+    "cited": false,
+    "domains": [
+      "kurashiru.com",
+      "anmar.co.jp",
+      "youtube.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "おでん 昆布 種類 結び昆布 食べ方"
+    ],
+    "tokens": 1257,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kurashiru.com",
+          "anmar.co.jp",
+          "youtube.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "おでん 昆布 種類 結び昆布 食べ方"
+        ],
+        "tokens": 631
+      },
+      {
+        "cited": true,
+        "domains": [
+          "konbu-suki.com",
+          "odendane.com",
+          "kobayashi-foods.co.jp",
+          "fushitaka.com",
+          "odashi.co.jp"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/oden-kombu"
+        ],
+        "searchQueries": [
+          "おでん 昆布 種類 結び昆布 おすすめ"
+        ],
+        "tokens": 626
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-iwashi-katsuo"
+    ],
+    "keyword": "イワシ 昆布締め",
+    "cited": false,
+    "domains": [
+      "cocolog-nifty.com",
+      "bimitsuri.jp",
+      "tankuma.jp",
+      "mi-journey.jp",
+      "circus-shimbashi.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "イワシ 昆布締め 特徴 作り方 味"
+    ],
+    "tokens": 1461,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "cocolog-nifty.com",
+          "bimitsuri.jp",
+          "tankuma.jp",
+          "mi-journey.jp",
+          "circus-shimbashi.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "イワシ 昆布締め 特徴 作り方 味"
+        ],
+        "tokens": 778
+      },
+      {
+        "cited": false,
+        "domains": [
+          "bimitsuri.jp",
+          "cocolog-nifty.com",
+          "delishkitchen.tv",
+          "kombu.or.jp",
+          "youtube.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "イワシ 昆布締め 特徴 作り方"
+        ],
+        "tokens": 683
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-beef"
+    ],
+    "keyword": "牛肉 昆布締め",
+    "cited": false,
+    "domains": [
+      "cuisine-kingdom.com",
+      "centralfoods.co.jp",
+      "lemon8-app.com",
+      "kuros.style",
+      "macaro-ni.jp",
+      "youtube.com",
+      "note.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "牛肉 昆布締め 特徴 作り方"
+    ],
+    "tokens": 1499,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "cuisine-kingdom.com",
+          "centralfoods.co.jp",
+          "lemon8-app.com",
+          "kuros.style",
+          "macaro-ni.jp",
+          "youtube.com",
+          "note.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "牛肉 昆布締め 特徴 作り方"
+        ],
+        "tokens": 737
+      },
+      {
+        "cited": true,
+        "domains": [
+          "cuisine-kingdom.com",
+          "centralfoods.co.jp",
+          "lemon8-app.com",
+          "konbu-suki.com",
+          "ogurayayamamoto.co.jp",
+          "kuros.style",
+          "youtube.com",
+          "note.com"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kobujime-beef"
+        ],
+        "searchQueries": [
+          "牛肉 昆布締め 特徴 作り方"
+        ],
+        "tokens": 762
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-tsukudani"
+    ],
+    "keyword": "昆布 佃煮",
+    "cited": false,
+    "domains": [
+      "yamauchi-f.com",
+      "7premium.jp",
+      "youtube.com",
+      "nissui.co.jp",
+      "kombu.co.jp",
+      "kurashiru.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 佃煮 特徴 種類 作り方"
+    ],
+    "tokens": 1268,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "yamauchi-f.com",
+          "7premium.jp",
+          "youtube.com",
+          "nissui.co.jp",
+          "kombu.co.jp",
+          "kurashiru.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 佃煮 特徴 種類 作り方"
+        ],
+        "tokens": 714
+      },
+      {
+        "cited": false,
+        "domains": [
+          "yamauchi-f.com",
+          "7premium.jp",
+          "youtube.com",
+          "ninben.co.jp",
+          "konbu.jp",
+          "kombu.co.jp",
+          "nissui.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 佃煮 特徴 種類 作り方"
+        ],
+        "tokens": 554
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-seaweed-types"
+    ],
+    "keyword": "昆布 わかめ ひじき 違い",
+    "cited": false,
+    "domains": [
+      "kaneryo.co.jp",
+      "yahoo.co.jp",
+      "agahairclinic.or.jp",
+      "kanehatsu.co.jp",
+      "hcts.co.jp",
+      "tohkonn.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 わかめ ひじき 違い"
+    ],
+    "tokens": 1842,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kaneryo.co.jp",
+          "yahoo.co.jp",
+          "agahairclinic.or.jp",
+          "kanehatsu.co.jp",
+          "hcts.co.jp",
+          "tohkonn.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 わかめ ひじき 違い"
+        ],
+        "tokens": 850
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kaneryo.co.jp",
+          "kanehatsu.co.jp",
+          "agahairclinic.or.jp",
+          "tohkonn.com",
+          "yahoo.co.jp",
+          "hcts.co.jp",
+          "chikyu-jin.club"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 わかめ ひじき 違い"
+        ],
+        "tokens": 992
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-life-cycle"
+    ],
+    "keyword": "昆布 育ち方",
+    "cited": false,
+    "domains": [
+      "ogurayayamamoto.co.jp",
+      "kai-hokkaido.com",
+      "fujicco.co.jp",
+      "hro.or.jp",
+      "kurakon.jp",
+      "marine-hakodate.jp",
+      "528.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 育ち方 生態 養殖"
+    ],
+    "tokens": 1726,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "ogurayayamamoto.co.jp",
+          "kai-hokkaido.com",
+          "fujicco.co.jp",
+          "hro.or.jp",
+          "kurakon.jp",
+          "marine-hakodate.jp",
+          "528.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 育ち方 生態 養殖"
+        ],
+        "tokens": 821
+      },
+      {
+        "cited": false,
+        "domains": [
+          "ogurayayamamoto.co.jp",
+          "fujicco.co.jp",
+          "hro.or.jp",
+          "kai-hokkaido.com",
+          "528.co.jp",
+          "marine-hakodate.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 育ち方 生態 養殖"
+        ],
+        "tokens": 905
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-cha-uses"
+    ],
+    "keyword": "昆布茶 使い方",
+    "cited": false,
+    "domains": [
+      "kurashiru.com",
+      "tokyogas-com.co.jp",
+      "youtube.com",
+      "macaro-ni.jp",
+      "itoen.jp",
+      "orangepage.net",
+      "fujishokuhin.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布茶 使い方 レシピ 調味料"
+    ],
+    "tokens": 1307,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kurashiru.com",
+          "tokyogas-com.co.jp",
+          "youtube.com",
+          "macaro-ni.jp",
+          "itoen.jp",
+          "orangepage.net",
+          "fujishokuhin.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布茶 使い方 レシピ 調味料"
+        ],
+        "tokens": 688
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kurashiru.com",
+          "tokyogas-com.co.jp",
+          "youtube.com",
+          "macaro-ni.jp",
+          "itoen.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布茶 使い方 レシピ 調味料"
+        ],
+        "tokens": 619
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "yudofu-kombu"
+    ],
+    "keyword": "湯豆腐 昆布",
+    "cited": false,
+    "domains": [
+      "olive-hitomawashi.com",
+      "yahoo.co.jp",
+      "note.com",
+      "ameblo.jp",
+      "quora.com",
+      "umami-labo.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "湯豆腐 昆布 理由 役割"
+    ],
+    "tokens": 1392,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "olive-hitomawashi.com",
+          "yahoo.co.jp",
+          "note.com",
+          "ameblo.jp",
+          "quora.com",
+          "umami-labo.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "湯豆腐 昆布 理由 役割"
+        ],
+        "tokens": 714
+      },
+      {
+        "cited": false,
+        "domains": [
+          "olive-hitomawashi.com",
+          "yahoo.co.jp",
+          "note.com",
+          "osaka21.or.jp",
+          "quora.com",
+          "mi-journey.jp",
+          "kurakon.jp",
+          "umami-labo.com",
+          "kobumasa.com",
+          "kombu.or.jp",
+          "fujicco.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "湯豆腐 昆布 敷き昆布",
+          "湯豆腐 昆布 役割 理由"
+        ],
+        "tokens": 678
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "toshikoshi-soba-dashi"
+    ],
+    "keyword": "年越しそば だし",
+    "cited": false,
+    "domains": [
+      "hatenablog.com",
+      "youtube.com",
+      "tokiwa-an.com",
+      "ukiya.co.jp",
+      "bunraku-soba.co.jp",
+      "kikkoman.co.jp",
+      "sirogohan.com",
+      "saint-care.com",
+      "kurashiru.com",
+      "sobadokoro-sarashina.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "年越しそば だし 関東 関西 違い",
+      "年越しそば 出汁 基本"
+    ],
+    "tokens": 1635,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "hatenablog.com",
+          "youtube.com",
+          "tokiwa-an.com",
+          "ukiya.co.jp",
+          "bunraku-soba.co.jp",
+          "kikkoman.co.jp",
+          "sirogohan.com",
+          "saint-care.com",
+          "kurashiru.com",
+          "sobadokoro-sarashina.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "年越しそば だし 関東 関西 違い",
+          "年越しそば 出汁 基本"
+        ],
+        "tokens": 911
+      },
+      {
+        "cited": false,
+        "domains": [
+          "higeta.co.jp",
+          "soba-musashiya.com",
+          "sobahonda.co.jp",
+          "ameblo.jp",
+          "youtube.com",
+          "ukiya.co.jp",
+          "oceans-nadia.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "年越しそば だし 基本 関東 関西"
+        ],
+        "tokens": 724
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-arrange"
+    ],
+    "keyword": "昆布締め 食べ方",
+    "cited": false,
+    "domains": [
+      "kanemitu.co.jp",
+      "hokurikumeihin.com",
+      "hakusando.co.jp",
+      "tankuma.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布締め 食べ方 美味しい食べ方"
+    ],
+    "tokens": 1253,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kanemitu.co.jp",
+          "hokurikumeihin.com",
+          "hakusando.co.jp",
+          "tankuma.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布締め 食べ方 美味しい食べ方"
+        ],
+        "tokens": 616
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kanemitu.co.jp",
+          "keison.jp",
+          "hokurikumeihin.com",
+          "hakusando.co.jp",
+          "tankuma.jp",
+          "youtube.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布締め 食べ方"
+        ],
+        "tokens": 637
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "nanakusa-gayu-dashi"
+    ],
+    "keyword": "七草がゆ だし",
+    "cited": false,
+    "domains": [
+      "youtube.com",
+      "kubara.co.jp",
+      "odashi.com",
+      "ameblo.jp",
+      "odashi.co.jp",
+      "yamaki.co.jp",
+      "ninben.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "七草がゆ だし",
+      "七草がゆ 出汁 何を使う"
+    ],
+    "tokens": 1296,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "youtube.com",
+          "kubara.co.jp",
+          "odashi.com",
+          "ameblo.jp",
+          "odashi.co.jp",
+          "yamaki.co.jp",
+          "ninben.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "七草がゆ だし",
+          "七草がゆ 出汁 何を使う"
+        ],
+        "tokens": 609
+      },
+      {
+        "cited": false,
+        "domains": [
+          "yahoo.co.jp",
+          "odashi.co.jp",
+          "youtube.com",
+          "tyuusui.com",
+          "kubara.co.jp",
+          "odashi.com",
+          "rikenvitamin.jp",
+          "kyuemon.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "七草粥 出汁 何を使う",
+          "七草がゆ だし"
+        ],
+        "tokens": 687
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-processed-foods"
+    ],
+    "keyword": "昆布 加工品",
+    "cited": false,
+    "domains": [
+      "gyoren.or.jp",
+      "kurakon.jp",
+      "kombu.or.jp",
+      "shiire.info",
+      "k-zukan.jp",
+      "konbumura.co.jp",
+      "sakana-shiireya.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布加工品 一覧",
+      "昆布 加工品 種類"
+    ],
+    "tokens": 2450,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "gyoren.or.jp",
+          "kurakon.jp",
+          "kombu.or.jp",
+          "shiire.info",
+          "k-zukan.jp",
+          "konbumura.co.jp",
+          "sakana-shiireya.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布加工品 一覧",
+          "昆布 加工品 種類"
+        ],
+        "tokens": 1317
+      },
+      {
+        "cited": false,
+        "domains": [
+          "gyoren.or.jp",
+          "shiire.info",
+          "k-zukan.jp",
+          "kombu.or.jp",
+          "kurakon.jp",
+          "kobumasa.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 加工品 種類 一覧"
+        ],
+        "tokens": 1133
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "ma-kombu"
+    ],
+    "keyword": "真昆布",
+    "cited": false,
+    "domains": [
+      "odashi.co.jp",
+      "kombu.or.jp",
+      "marine-hakodate.jp",
+      "netshousha.com",
+      "odashiya.jp",
+      "kurakon.jp",
+      "odashi-koubou.com",
+      "konbumura.co.jp",
+      "konjikyo.or.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "真昆布 特徴 産地 用途"
+    ],
+    "tokens": 1423,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "odashi.co.jp",
+          "kombu.or.jp",
+          "marine-hakodate.jp",
+          "netshousha.com",
+          "odashiya.jp",
+          "kurakon.jp",
+          "odashi-koubou.com",
+          "konbumura.co.jp",
+          "konjikyo.or.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "真昆布 特徴 産地 用途"
+        ],
+        "tokens": 715
+      },
+      {
+        "cited": false,
+        "domains": [
+          "odashiya.jp",
+          "marine-hakodate.jp",
+          "odashi.co.jp",
+          "netshousha.com",
+          "odashi-koubou.com",
+          "konbumura.co.jp",
+          "konjikyo.or.jp",
+          "kombu.or.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "真昆布 特徴 産地 用途"
+        ],
+        "tokens": 708
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "rausu-kombu"
+    ],
+    "keyword": "羅臼昆布",
+    "cited": false,
+    "domains": [
+      "odashiya.jp",
+      "rausu.com",
+      "macaro-ni.jp",
+      "odashi.co.jp",
+      "rakuten.co.jp",
+      "nishihyogo.com",
+      "rausu-kombu.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "羅臼昆布 特徴 要点"
+    ],
+    "tokens": 1775,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "odashiya.jp",
+          "rausu.com",
+          "macaro-ni.jp",
+          "odashi.co.jp",
+          "rakuten.co.jp",
+          "nishihyogo.com",
+          "rausu-kombu.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "羅臼昆布 特徴 要点"
+        ],
+        "tokens": 851
+      },
+      {
+        "cited": false,
+        "domains": [
+          "odashiya.jp",
+          "rausu.com",
+          "odashi-koubou.com",
+          "odashi.co.jp",
+          "rakuten.co.jp",
+          "macaro-ni.jp",
+          "nishihyogo.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "羅臼昆布 特徴 要点"
+        ],
+        "tokens": 924
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombumaki"
+    ],
+    "keyword": "昆布巻き 作り方",
+    "cited": false,
+    "domains": [
+      "kikkoman.co.jp",
+      "kurakon.jp",
+      "yokotayahonten.com",
+      "kyounoryouri.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布巻き 作り方 基本"
+    ],
+    "tokens": 1813,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kikkoman.co.jp",
+          "kurakon.jp",
+          "yokotayahonten.com",
+          "kyounoryouri.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布巻き 作り方 基本"
+        ],
+        "tokens": 943
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kikkoman.co.jp",
+          "kyounoryouri.jp",
+          "kurakon.jp",
+          "a-aji.jp",
+          "ogurakonbu.co.jp",
+          "youtube.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布巻き 作り方 基本"
+        ],
+        "tokens": 870
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-katsuo-dashi"
+    ],
+    "keyword": "昆布だし 鰹だし 違い",
+    "cited": true,
+    "domains": [
+      "yamaki.co.jp",
+      "yahoo.co.jp",
+      "brita.co.jp",
+      "sincerite.jp",
+      "konbu-suki.com",
+      "ncf-kids.com"
+    ],
+    "citedUrls": [
+      "https://konbu-suki.com/guide/kombu-katsuo-dashi"
+    ],
+    "searchQueries": [
+      "昆布だし 鰹だし 違い 要点"
+    ],
+    "tokens": 1363,
+    "runs": [
+      {
+        "cited": true,
+        "domains": [
+          "yamaki.co.jp",
+          "yahoo.co.jp",
+          "brita.co.jp",
+          "sincerite.jp",
+          "konbu-suki.com",
+          "ncf-kids.com"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kombu-katsuo-dashi"
+        ],
+        "searchQueries": [
+          "昆布だし 鰹だし 違い 要点"
+        ],
+        "tokens": 816
+      },
+      {
+        "cited": false,
+        "domains": [],
+        "citedUrls": [],
+        "searchQueries": [],
+        "tokens": 547,
+        "error": "引用元が0件（検索結果なし）"
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-hare"
+    ],
+    "keyword": "正月 昆布締め",
+    "cited": false,
+    "domains": [
+      "croissant-online.jp",
+      "youtube.com",
+      "kyounoryouri.jp",
+      "tankuma.jp",
+      "livedoor.jp",
+      "daily-yamazaki.com",
+      "japanpost.jp",
+      "toranomon-ichiba.com",
+      "gurusuguri.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "おせち 昆布締め 意味",
+      "正月 昆布締め"
+    ],
+    "tokens": 1545,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "croissant-online.jp",
+          "youtube.com",
+          "kyounoryouri.jp",
+          "tankuma.jp",
+          "livedoor.jp",
+          "daily-yamazaki.com",
+          "japanpost.jp",
+          "toranomon-ichiba.com",
+          "gurusuguri.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "おせち 昆布締め 意味",
+          "正月 昆布締め"
+        ],
+        "tokens": 809
+      },
+      {
+        "cited": false,
+        "domains": [
+          "croissant-online.jp",
+          "tankuma.jp",
+          "youtube.com",
+          "kyounoryouri.jp",
+          "daily-yamazaki.com",
+          "japanpost.jp",
+          "chunagon.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "おせち 昆布締め 意味",
+          "正月 昆布締め"
+        ],
+        "tokens": 736
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-salmon"
+    ],
+    "keyword": "サーモン 昆布締め",
+    "cited": true,
+    "domains": [
+      "konbu-suki.com",
+      "orangepage.net",
+      "hatenablog.com",
+      "youtube.com",
+      "mi-journey.jp"
+    ],
+    "citedUrls": [
+      "https://konbu-suki.com/guide/kobujime-salmon"
+    ],
+    "searchQueries": [
+      "サーモン 昆布締め 特徴 作り方"
+    ],
+    "tokens": 1253,
+    "runs": [
+      {
+        "cited": true,
+        "domains": [
+          "konbu-suki.com",
+          "orangepage.net",
+          "hatenablog.com",
+          "youtube.com",
+          "mi-journey.jp"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kobujime-salmon"
+        ],
+        "searchQueries": [
+          "サーモン 昆布締め 特徴 作り方"
+        ],
+        "tokens": 628
+      },
+      {
+        "cited": true,
+        "domains": [
+          "orangepage.net",
+          "delishkitchen.tv",
+          "konbu-suki.com",
+          "youtube.com"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kobujime-salmon"
+        ],
+        "searchQueries": [
+          "サーモン 昆布締め 特徴 作り方"
+        ],
+        "tokens": 625
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-tai"
+    ],
+    "keyword": "鯛 昆布締め",
+    "cited": false,
+    "domains": [
+      "medetaiya.jp",
+      "delishkitchen.tv",
+      "yutori.co.jp",
+      "tankuma.jp",
+      "orangepage.net",
+      "sirogohan.com",
+      "itoyokado.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "鯛 昆布締め 特徴 作り方"
+    ],
+    "tokens": 1482,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "medetaiya.jp",
+          "delishkitchen.tv",
+          "yutori.co.jp",
+          "tankuma.jp",
+          "orangepage.net",
+          "sirogohan.com",
+          "itoyokado.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "鯛 昆布締め 特徴 作り方"
+        ],
+        "tokens": 760
+      },
+      {
+        "cited": false,
+        "domains": [
+          "tankuma.jp",
+          "medetaiya.jp",
+          "dornqimavexor.shop",
+          "orangepage.net",
+          "sirogohan.com",
+          "kyokonbu.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "鯛 昆布締め 特徴 作り方"
+        ],
+        "tokens": 722
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-tips"
+    ],
+    "keyword": "昆布締め 失敗",
+    "cited": false,
+    "domains": [
+      "tankuma.jp",
+      "rakuten.co.jp",
+      "yahoo.co.jp",
+      "serai.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布締め 失敗 原因 対策",
+      "昆布締め 失敗 しょっぱい 腐る"
+    ],
+    "tokens": 1719,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "tankuma.jp",
+          "rakuten.co.jp",
+          "yahoo.co.jp",
+          "serai.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布締め 失敗 原因 対策",
+          "昆布締め 失敗 しょっぱい 腐る"
+        ],
+        "tokens": 824
+      },
+      {
+        "cited": false,
+        "domains": [
+          "tankuma.jp",
+          "tsurihack.com",
+          "rakuten.co.jp",
+          "yahoo.co.jp",
+          "setofishing.com",
+          "serai.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布締め 失敗 塩辛い 傷む",
+          "昆布締め 失敗 原因 対策"
+        ],
+        "tokens": 895
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-chicken"
+    ],
+    "keyword": "鶏むね肉 昆布締め",
+    "cited": false,
+    "domains": [
+      "nichinichi-magazine.com",
+      "gm-takeda-shop.com",
+      "kombu.or.jp",
+      "delishkitchen.tv",
+      "tankuma.jp",
+      "exblog.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "鶏むね肉 昆布締め 特徴 メリット 作り方"
+    ],
+    "tokens": 1561,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "nichinichi-magazine.com",
+          "gm-takeda-shop.com",
+          "kombu.or.jp",
+          "delishkitchen.tv",
+          "tankuma.jp",
+          "exblog.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "鶏むね肉 昆布締め 特徴 メリット 作り方"
+        ],
+        "tokens": 707
+      },
+      {
+        "cited": false,
+        "domains": [
+          "nichinichi-magazine.com",
+          "gm-takeda-shop.com",
+          "kombu.or.jp",
+          "tankuma.jp",
+          "zakkokuya.co.jp",
+          "exblog.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "鶏むね肉 昆布締め 特徴 メリット 作り方"
+        ],
+        "tokens": 854
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-hirame"
+    ],
+    "keyword": "ヒラメ 昆布締め",
+    "cited": false,
+    "domains": [
+      "delishkitchen.tv",
+      "serai.jp",
+      "mi-journey.jp",
+      "yutori.co.jp",
+      "aomori-tourism.com",
+      "kazutoshimaru.net",
+      "youtube.com",
+      "ameblo.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "ヒラメ 昆布締め 特徴 作り方"
+    ],
+    "tokens": 1679,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "delishkitchen.tv",
+          "serai.jp",
+          "mi-journey.jp",
+          "yutori.co.jp",
+          "aomori-tourism.com",
+          "kazutoshimaru.net",
+          "youtube.com",
+          "ameblo.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "ヒラメ 昆布締め 特徴 作り方"
+        ],
+        "tokens": 821
+      },
+      {
+        "cited": true,
+        "domains": [
+          "delishkitchen.tv",
+          "konbu-suki.com",
+          "tankuma.jp",
+          "mi-journey.jp",
+          "aomori-tourism.com",
+          "kazutoshimaru.net",
+          "serai.jp"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kobujime-hirame"
+        ],
+        "searchQueries": [
+          "ヒラメ 昆布締め 要点 作り方 特徴"
+        ],
+        "tokens": 858
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime-vegetables"
+    ],
+    "keyword": "野菜 昆布締め",
+    "cited": true,
+    "domains": [
+      "youtube.com",
+      "tankuma.jp",
+      "nichinichi-magazine.com",
+      "konbu-suki.com",
+      "exblog.jp"
+    ],
+    "citedUrls": [
+      "https://konbu-suki.com/guide/kobujime-vegetables"
+    ],
+    "searchQueries": [
+      "野菜 昆布締め 作り方 コツ メリット"
+    ],
+    "tokens": 1842,
+    "runs": [
+      {
+        "cited": true,
+        "domains": [
+          "youtube.com",
+          "tankuma.jp",
+          "nichinichi-magazine.com",
+          "konbu-suki.com",
+          "exblog.jp"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kobujime-vegetables"
+        ],
+        "searchQueries": [
+          "野菜 昆布締め 作り方 コツ メリット"
+        ],
+        "tokens": 937
+      },
+      {
+        "cited": true,
+        "domains": [
+          "konbu-suki.com",
+          "nichinichi-magazine.com",
+          "nextweekend.jp",
+          "muroyanokonbu.com",
+          "tankuma.jp",
+          "youtube.com",
+          "exblog.jp"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kobujime-vegetables"
+        ],
+        "searchQueries": [
+          "野菜の昆布締め レシピ コツ",
+          "野菜 昆布締め メリット ココツ やり方"
+        ],
+        "tokens": 905
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kobujime"
+    ],
+    "keyword": "昆布締め 作り方",
+    "cited": false,
+    "domains": [
+      "tankuma.jp",
+      "houkon.co.jp",
+      "yutori.co.jp",
+      "odashi.co.jp",
+      "mi-journey.jp",
+      "youtube.com",
+      "medetaiya.jp",
+      "econews.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布締め 作り方 基本"
+    ],
+    "tokens": 1534,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "tankuma.jp",
+          "houkon.co.jp",
+          "yutori.co.jp",
+          "odashi.co.jp",
+          "mi-journey.jp",
+          "youtube.com",
+          "medetaiya.jp",
+          "econews.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布締め 作り方 基本"
+        ],
+        "tokens": 778
+      },
+      {
+        "cited": false,
+        "domains": [
+          "yutori.co.jp",
+          "odashi.co.jp",
+          "mi-journey.jp",
+          "youtube.com",
+          "tankuma.jp",
+          "houkon.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布締め 作り方 基本"
+        ],
+        "tokens": 756
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "gagome-kombu"
+    ],
+    "keyword": "がごめ昆布",
+    "cited": false,
+    "domains": [
+      "konbu-gagome.com",
+      "ishokudougen.com",
+      "shinpu.jp",
+      "konbumura.co.jp",
+      "jirochoya.com",
+      "teppenya.com",
+      "openlab.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "がごめ昆布 特徴 効能"
+    ],
+    "tokens": 1422,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "konbu-gagome.com",
+          "ishokudougen.com",
+          "shinpu.jp",
+          "konbumura.co.jp",
+          "jirochoya.com",
+          "teppenya.com",
+          "openlab.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "がごめ昆布 特徴 効能"
+        ],
+        "tokens": 647
+      },
+      {
+        "cited": false,
+        "domains": [
+          "konbumura.co.jp",
+          "ishokudougen.com",
+          "jirochoya.com",
+          "teppenya.com",
+          "sakana.ne.jp",
+          "konbu-gagome.com",
+          "hakodate-yana.com",
+          "shibanuma.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "がごめ昆布 特徴 効能 要点"
+        ],
+        "tokens": 775
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "tororo-oboro"
+    ],
+    "keyword": "とろろ昆布 おぼろ昆布 違い",
+    "cited": false,
+    "domains": [
+      "delishkitchen.tv",
+      "oguraya-shop.jp",
+      "tominosuke.com",
+      "rakuten.co.jp",
+      "maff.go.jp",
+      "konbumura.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "とろろ昆布 おぼろ昆布 違い"
+    ],
+    "tokens": 1337,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "delishkitchen.tv",
+          "oguraya-shop.jp",
+          "tominosuke.com",
+          "rakuten.co.jp",
+          "maff.go.jp",
+          "konbumura.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "とろろ昆布 おぼろ昆布 違い"
+        ],
+        "tokens": 648
+      },
+      {
+        "cited": false,
+        "domains": [
+          "delishkitchen.tv",
+          "rakuten.co.jp",
+          "tominosuke.com",
+          "oguraya-shop.jp",
+          "maff.go.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "とろろ昆布 おぼろ昆布 違い"
+        ],
+        "tokens": 689
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-water"
+    ],
+    "keyword": "昆布水 作り方",
+    "cited": false,
+    "domains": [
+      "youtube.com",
+      "rakuten.co.jp",
+      "odashi.co.jp",
+      "tankuma.jp",
+      "delishkitchen.tv",
+      "lettuceclub.net",
+      "suehiro-konbu.jp",
+      "kyounoryouri.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布水 作り方 基本"
+    ],
+    "tokens": 1481,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "youtube.com",
+          "rakuten.co.jp",
+          "odashi.co.jp",
+          "tankuma.jp",
+          "delishkitchen.tv",
+          "lettuceclub.net",
+          "suehiro-konbu.jp",
+          "kyounoryouri.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布水 作り方 基本"
+        ],
+        "tokens": 742
+      },
+      {
+        "cited": false,
+        "domains": [
+          "rakuten.co.jp",
+          "youtube.com",
+          "note.com",
+          "odashi.co.jp",
+          "lettuceclub.net",
+          "asajikan.jp",
+          "taberutokurasuto.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布水 作り方 基本"
+        ],
+        "tokens": 739
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "how-to-choose-kombu"
+    ],
+    "keyword": "昆布 選び方",
+    "cited": false,
+    "domains": [
+      "kombu.or.jp",
+      "kodomo-meal.jp",
+      "odashiya.jp",
+      "tabechoku.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 選び方 種類 用途"
+    ],
+    "tokens": 1664,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kombu.or.jp",
+          "kodomo-meal.jp",
+          "odashiya.jp",
+          "tabechoku.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 選び方 種類 用途"
+        ],
+        "tokens": 791
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kombu.or.jp",
+          "odashiya.jp",
+          "kodomo-meal.jp",
+          "tabechoku.com",
+          "torii-kelp.co.jp",
+          "tokyo-gas.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 選び方 種類 用途"
+        ],
+        "tokens": 873
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-comparison"
+    ],
+    "keyword": "昆布 違い",
+    "cited": false,
+    "domains": [
+      "sirogohan.com",
+      "taberutokurasuto.com",
+      "kombu.or.jp",
+      "tyuusui.com",
+      "odashiya.jp",
+      "odashi.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 種類 違い 要点",
+      "昆布の選び方 違い まとめ"
+    ],
+    "tokens": 1694,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "sirogohan.com",
+          "taberutokurasuto.com",
+          "kombu.or.jp",
+          "tyuusui.com",
+          "odashiya.jp",
+          "odashi.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 種類 違い 要点",
+          "昆布の選び方 違い まとめ"
+        ],
+        "tokens": 875
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kodomo-meal.jp",
+          "sincerite.jp",
+          "odashi.co.jp",
+          "dashi.style",
+          "marukome.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 違い 種類 特徴 出汁"
+        ],
+        "tokens": 819
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-types"
+    ],
+    "keyword": "昆布 種類",
+    "cited": false,
+    "domains": [
+      "konbumura.co.jp",
+      "sirogohan.com",
+      "fujishokuhin.jp",
+      "ogurayayamamoto.co.jp",
+      "h-skk.or.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 種類 特徴 一覧"
+    ],
+    "tokens": 1962,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "konbumura.co.jp",
+          "sirogohan.com",
+          "fujishokuhin.jp",
+          "ogurayayamamoto.co.jp",
+          "h-skk.or.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 種類 特徴 一覧"
+        ],
+        "tokens": 918
+      },
+      {
+        "cited": false,
+        "domains": [
+          "konbumura.co.jp",
+          "ogurayayamamoto.co.jp",
+          "h-skk.or.jp",
+          "sirogohan.com",
+          "fujishokuhin.jp",
+          "natori.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 種類 特徴 一覧"
+        ],
+        "tokens": 1044
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "how-to-make-dashi"
+    ],
+    "keyword": "昆布だし 取り方",
+    "cited": false,
+    "domains": [
+      "sirogohan.com",
+      "youtube.com",
+      "kombu.or.jp",
+      "delishkitchen.tv",
+      "odashiya.jp",
+      "kikkoman.co.jp",
+      "odashi.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布だし 取り方 基本"
+    ],
+    "tokens": 1546,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "sirogohan.com",
+          "youtube.com",
+          "kombu.or.jp",
+          "delishkitchen.tv",
+          "odashiya.jp",
+          "kikkoman.co.jp",
+          "odashi.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布だし 取り方 基本"
+        ],
+        "tokens": 753
+      },
+      {
+        "cited": false,
+        "domains": [
+          "sirogohan.com",
+          "cambspeterboroughlmi.co.uk",
+          "kombu.or.jp",
+          "youtube.com",
+          "odashiya.jp",
+          "cotogoto.jp",
+          "kikkoman.co.jp",
+          "odashi.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布だし 取り方 基本"
+        ],
+        "tokens": 793
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-nutrition"
+    ],
+    "keyword": "昆布 栄養",
+    "cited": false,
+    "domains": [
+      "115283.jp",
+      "kombu.or.jp",
+      "marine-hakodate.jp",
+      "gyoren.or.jp",
+      "takeya.co.jp",
+      "health2sync.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 栄養 効果"
+    ],
+    "tokens": 1226,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "115283.jp",
+          "kombu.or.jp",
+          "marine-hakodate.jp",
+          "gyoren.or.jp",
+          "takeya.co.jp",
+          "health2sync.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 栄養 効果"
+        ],
+        "tokens": 605
+      },
+      {
+        "cited": false,
+        "domains": [
+          "gyoren.or.jp",
+          "fujicco.co.jp",
+          "fujishokuhin.jp",
+          "kurakon.jp",
+          "marine-hakodate.jp",
+          "kombu.or.jp",
+          "kobutora-nishii.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 栄養 効能"
+        ],
+        "tokens": 621
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "shiokombu-guide"
+    ],
+    "keyword": "塩昆布 使い方",
+    "cited": false,
+    "domains": [
+      "mynavi.jp",
+      "youtube.com",
+      "delishkitchen.tv",
+      "kurakon.jp",
+      "kurashiru.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "塩昆布 使い方 レシピ 定番"
+    ],
+    "tokens": 1535,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "mynavi.jp",
+          "youtube.com",
+          "delishkitchen.tv",
+          "kurakon.jp",
+          "kurashiru.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "塩昆布 使い方 レシピ 定番"
+        ],
+        "tokens": 731
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kurakon.jp",
+          "mynavi.jp",
+          "youtube.com",
+          "delishkitchen.tv",
+          "kurashiru.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "塩昆布 使い方 レシピ 定番"
+        ],
+        "tokens": 804
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-storage"
+    ],
+    "keyword": "昆布 保存方法",
+    "cited": false,
+    "domains": [
+      "odashiya.jp",
+      "oguraya-shop.jp",
+      "kurakon.jp",
+      "youtube.com",
+      "asahi-kasei.co.jp",
+      "freshmackerel.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 保存方法 要点"
+    ],
+    "tokens": 1150,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "odashiya.jp",
+          "oguraya-shop.jp",
+          "kurakon.jp",
+          "youtube.com",
+          "asahi-kasei.co.jp",
+          "freshmackerel.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 保存方法 要点"
+        ],
+        "tokens": 562
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kurakon.jp",
+          "ogurakonbu.co.jp",
+          "freshmackerel.com",
+          "youtube.com",
+          "rausu.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 保存方法 要点"
+        ],
+        "tokens": 588
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-recipes"
+    ],
+    "keyword": "昆布 レシピ",
+    "cited": false,
+    "domains": [
+      "delishkitchen.tv",
+      "sumireiro.com",
+      "kikkoman.co.jp",
+      "ajinomoto.co.jp",
+      "kurakon.jp",
+      "konbu-fujii.com",
+      "kurashiru.com",
+      "rakuten.co.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 レシピ 人気 簡単"
+    ],
+    "tokens": 1653,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "delishkitchen.tv",
+          "sumireiro.com",
+          "kikkoman.co.jp",
+          "ajinomoto.co.jp",
+          "kurakon.jp",
+          "konbu-fujii.com",
+          "kurashiru.com",
+          "rakuten.co.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 レシピ 人気 簡単"
+        ],
+        "tokens": 747
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kikkoman.co.jp",
+          "rakuten.co.jp",
+          "kurakon.jp",
+          "delishkitchen.tv",
+          "ajinomoto.co.jp",
+          "kurashiru.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 レシピ 人気 簡単"
+        ],
+        "tokens": 906
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-history"
+    ],
+    "keyword": "昆布ロード",
+    "cited": false,
+    "domains": [
+      "hikarikaisou.co.jp",
+      "gov-online.go.jp",
+      "seimi.net",
+      "kitamae-bune.com",
+      "pressnow.jp",
+      "mizu.gr.jp",
+      "marine-hakodate.jp",
+      "westjr.co.jp",
+      "note.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布ロード 要点",
+      "昆布ロード とは"
+    ],
+    "tokens": 1595,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "hikarikaisou.co.jp",
+          "gov-online.go.jp",
+          "seimi.net",
+          "kitamae-bune.com",
+          "pressnow.jp",
+          "mizu.gr.jp",
+          "marine-hakodate.jp",
+          "westjr.co.jp",
+          "note.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布ロード 要点",
+          "昆布ロード とは"
+        ],
+        "tokens": 830
+      },
+      {
+        "cited": false,
+        "domains": [
+          "mizu.gr.jp",
+          "manabinoba.com",
+          "gov-online.go.jp",
+          "hikarikaisou.co.jp",
+          "westjr.co.jp",
+          "kitamae-bune.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布ロード とは",
+          "昆布ロード 要点"
+        ],
+        "tokens": 765
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-production"
+    ],
+    "keyword": "昆布 産地",
+    "cited": false,
+    "domains": [
+      "kombu.or.jp",
+      "kaneryo.co.jp",
+      "hyponex.co.jp",
+      "kurakon.jp",
+      "marine-hakodate.jp",
+      "seimi.net",
+      "h-skk.or.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "昆布 産地 特徴 日本"
+    ],
+    "tokens": 1893,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "kombu.or.jp",
+          "kaneryo.co.jp",
+          "hyponex.co.jp",
+          "kurakon.jp",
+          "marine-hakodate.jp",
+          "seimi.net",
+          "h-skk.or.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 産地 特徴 日本"
+        ],
+        "tokens": 989
+      },
+      {
+        "cited": false,
+        "domains": [
+          "kombu.or.jp",
+          "dashi.style",
+          "konjikyo.or.jp",
+          "marine-hakodate.jp",
+          "kurakon.jp",
+          "sirogohan.com",
+          "seimi.net",
+          "h-skk.or.jp",
+          "kyotokonbu.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 産地 特徴"
+        ],
+        "tokens": 904
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-oyatsu-guide"
+    ],
+    "keyword": "昆布 おやつ おすすめ",
+    "cited": false,
+    "domains": [
+      "dcmiyoshi.com",
+      "shinyusha.co.jp",
+      "rakuten.co.jp",
+      "monotaro.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "おやつ昆布 おすすめ 人気"
+    ],
+    "tokens": 1536,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "dcmiyoshi.com",
+          "shinyusha.co.jp",
+          "rakuten.co.jp",
+          "monotaro.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "おやつ昆布 おすすめ 人気"
+        ],
+        "tokens": 697
+      },
+      {
+        "cited": false,
+        "domains": [
+          "monotaro.com",
+          "yahoo.co.jp",
+          "took.jp",
+          "sk2han.com",
+          "shinyusha.co.jp",
+          "rakuten.co.jp",
+          "kakaku.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "昆布 おやつ おすすめ 人気"
+        ],
+        "tokens": 839
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "oshaburi-kombu"
+    ],
+    "keyword": "おしゃぶり昆布 おすすめ",
+    "cited": false,
+    "domains": [
+      "dcmiyoshi.com",
+      "otoshu.com",
+      "bg-mania.jp",
+      "took.jp",
+      "rakuten.co.jp",
+      "monotaro.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "おしゃぶり昆布 おすすめ 人気"
+    ],
+    "tokens": 1412,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "dcmiyoshi.com",
+          "otoshu.com",
+          "bg-mania.jp",
+          "took.jp",
+          "rakuten.co.jp",
+          "monotaro.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "おしゃぶり昆布 おすすめ 人気"
+        ],
+        "tokens": 741
+      },
+      {
+        "cited": false,
+        "domains": [
+          "dcmiyoshi.com",
+          "otoshu.com",
+          "monotaro.com",
+          "bg-mania.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "おしゃぶり昆布 おすすめ 人気"
+        ],
+        "tokens": 671
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "miyako-kombu"
+    ],
+    "keyword": "都こんぶ 種類",
+    "cited": false,
+    "domains": [
+      "wikipedia.org",
+      "dagashijiten.com",
+      "yodobashi.com",
+      "withnews.jp",
+      "rakuten.co.jp",
+      "raku-uru.jp"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "都こんぶ 種類",
+      "中野物産 都こんぶ ラインナップ"
+    ],
+    "tokens": 1687,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "wikipedia.org",
+          "dagashijiten.com",
+          "yodobashi.com",
+          "withnews.jp",
+          "rakuten.co.jp",
+          "raku-uru.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "都こんぶ 種類",
+          "中野物産 都こんぶ ラインナップ"
+        ],
+        "tokens": 898
+      },
+      {
+        "cited": false,
+        "domains": [
+          "dagashijiten.com",
+          "withnews.jp",
+          "wikipedia.org",
+          "kakaku.com",
+          "yodobashi.com",
+          "rakuten.co.jp",
+          "raku-uru.jp"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "都こんぶ 種類",
+          "中野物産 都こんぶ ラインナップ"
+        ],
+        "tokens": 789
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "otsumami-kombu"
+    ],
+    "keyword": "おつまみ昆布 おすすめ",
+    "cited": false,
+    "domains": [
+      "yahoo.co.jp",
+      "shinyusha.co.jp",
+      "rakuten.co.jp",
+      "dcmiyoshi.com",
+      "kakaku.com",
+      "monotaro.com"
+    ],
+    "citedUrls": [],
+    "searchQueries": [
+      "おつまみ昆布 おすすめ 人気"
+    ],
+    "tokens": 1652,
+    "runs": [
+      {
+        "cited": false,
+        "domains": [
+          "yahoo.co.jp",
+          "shinyusha.co.jp",
+          "rakuten.co.jp",
+          "dcmiyoshi.com",
+          "kakaku.com",
+          "monotaro.com"
+        ],
+        "citedUrls": [],
+        "searchQueries": [
+          "おつまみ昆布 おすすめ 人気"
+        ],
+        "tokens": 858
+      },
+      {
+        "cited": true,
+        "domains": [
+          "yahoo.co.jp",
+          "rakuten.co.jp",
+          "monotaro.com",
+          "konbu-suki.com",
+          "stylemap.co.jp",
+          "kakaku.com",
+          "shinyusha.co.jp"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kombu-oyatsu-guide"
+        ],
+        "searchQueries": [
+          "おつまみ昆布 種類 選び方",
+          "おつまみ昆布 おすすめ 人気"
+        ],
+        "tokens": 794
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "kombu-diet-oyatsu"
+    ],
+    "keyword": "昆布 おやつ ダイエット",
+    "cited": true,
+    "domains": [
+      "dcmiyoshi.com",
+      "chance-gym.com",
+      "olive-hitomawashi.com",
+      "calorietradejapan.com",
+      "kobayashi-foods.co.jp",
+      "hotpepper.jp",
+      "theorder.nagoya",
+      "konbu-suki.com"
+    ],
+    "citedUrls": [
+      "https://konbu-suki.com/guide/kombu-diet-oyatsu"
+    ],
+    "searchQueries": [
+      "昆布 おやつ ダイエット 効果"
+    ],
+    "tokens": 1675,
+    "runs": [
+      {
+        "cited": true,
+        "domains": [
+          "dcmiyoshi.com",
+          "chance-gym.com",
+          "olive-hitomawashi.com",
+          "calorietradejapan.com",
+          "kobayashi-foods.co.jp",
+          "hotpepper.jp",
+          "theorder.nagoya",
+          "konbu-suki.com"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kombu-diet-oyatsu"
+        ],
+        "searchQueries": [
+          "昆布 おやつ ダイエット 効果"
+        ],
+        "tokens": 850
+      },
+      {
+        "cited": true,
+        "domains": [
+          "dcmiyoshi.com",
+          "olive-hitomawashi.com",
+          "hotpepper.jp",
+          "health2sync.com",
+          "konbu-suki.com",
+          "biteki.com",
+          "kobayashi-foods.co.jp"
+        ],
+        "citedUrls": [
+          "https://konbu-suki.com/guide/kombu-diet-oyatsu"
+        ],
+        "searchQueries": [
+          "昆布 おやつ ダイエット 効果 メリット 注意点"
+        ],
+        "tokens": 825
+      }
+    ]
+  }
+]
