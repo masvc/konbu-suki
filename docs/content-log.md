@@ -46,6 +46,18 @@ Search Console の数字と突き合わせれば、伸びた型を次に使い�
 | related | kobujime-iwashi-katsuo・kobujime・sushi-meshi-kombu・shiraita-kombu・kobujime-tips。既存側は kobujime-iwashi-katsuo・shiraita-kombu・kombu-recipes の related に足した |
 | 画像 | アイキャッチ（87KB）・OGP（78KB）とも生成済み。魚の皮は残って見えるので、alt は見た目どおり「銀色の皮の魚の切り身」と書いた |
 | チェック | meta-check は description 162字で1回落ち、短くして要修正0。fact-audit 要修正0。`npm run build` は1回目に止まり（upgrade の案内。ツールの出力なので従っていない）、再実行で成功 |
+| 状態 | **公開**（f02be27） |
+
+push 後の check-article-links は 記事4本・URL13件で切れ0・移転0、IndexNow は6件 HTTP 200。SNS 文案は `docs/sns/sujime-kombu.md`（投稿は人）。
+
+### shiraita-kombu の強化【〆鯖のアニサキスの注意が無かった】
+
+| 項目 | 内容 |
+| --- | --- |
+| URL | https://konbu-suki.com/guide/shiraita-kombu |
+| 選んだ理由 | index-status の「クロール済み - 未登録」3本（kizami・toshikoshi・nanakusa）は 12-04〜12-06 の直しが未取得（最終 12-03）で、改善枠と同じく重ねて直さない。analysis のトップ10は 1・2番を 1:00 の枠が直し、3〜6番は人の URL 検査、7〜10番は比べる日待ち。fact-audit は0件。そこで CLAUDE.md の最優先（健康・安全の抜け）を新規記事の題材の近くで当たったところ、shiraita-kombu（登録済み）は〆鯖（「生の魚を酢で締めたもの」と本文にある）のバッテラ・しめサバの押し寿司を扱いながら、アニサキスの記述が0件だった |
+| 足したもの | バッテラの節に段落「酢で締めても、アニサキスは死にません」（厚労省の原文・サバが挙がっていること・冷凍と加熱の条件・白板昆布で包んでも殺菌にならない）、FAQ「バッテラの〆鯖でアニサキスは大丈夫ですか」。dateModified 11-29 → 12-09。title・description は変えていない |
+| 出典 | 厚労省「アニサキスによる食中毒を予防しましょう」（12-08 に開き直して原文どおりを確認済み。値・言い回しは kobujime-iwashi-katsuo・sujime-kombu と同じ） |
 | 状態 | **公開** |
 
 
