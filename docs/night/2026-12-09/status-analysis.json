@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-12-09T14:00:04.894Z",
+  "minutes": 16,
+  "limitMinutes": 100,
+  "commits": [
+    "分析枠の記録: 登録42/57・クロール済み未登録3（5夜同じ）・AI引用 毎回3、おでんは title を変えず FAQ で拾う"
+  ],
+  "exit": 0,
+  "trouble": []
+}
