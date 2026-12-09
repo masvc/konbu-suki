@@ -894,7 +894,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-12-04",
     searchKeyword: "とろろ昆布",
     targetQuery: "とろろ昆布 おにぎり",
-    related: ["tororo-oboro", "kombu-cha-uses", "kombu-history", "kombu-processed-foods", "kubu-jushi"],
+    related: ["tororo-oboro", "kombu-cha-uses", "kombu-history", "kombu-processed-foods", "kubu-jushi", "kombu-recipes"],
     recipe: {
       name: "とろろ昆布のおにぎり",
       category: "郷土料理",
