@@ -1,0 +1,12 @@
+{
+  "slot": "create",
+  "title": "新規記事",
+  "startedAt": "2026-12-10T18:00:02.479Z",
+  "minutes": 5,
+  "limitMinutes": 100,
+  "commits": [
+    "新規枠の記録: 本番停止のため新規0本、産地の都道府県別は資料を読めず保留"
+  ],
+  "exit": 0,
+  "trouble": []
+}
