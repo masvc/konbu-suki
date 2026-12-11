@@ -1,0 +1,12 @@
+{
+  "slot": "create",
+  "title": "新規記事",
+  "startedAt": "2026-12-11T18:00:04.966Z",
+  "minutes": 2,
+  "limitMinutes": 100,
+  "commits": [
+    "年越しそばのだしの記事の「下の表」を位置に頼らない言い回しに直し、新規枠の保留を記録した"
+  ],
+  "exit": 0,
+  "trouble": []
+}
