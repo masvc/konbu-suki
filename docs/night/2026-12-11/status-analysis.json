@@ -1,0 +1,12 @@
+{
+  "slot": "analysis",
+  "title": "分析",
+  "startedAt": "2026-12-11T14:00:02.914Z",
+  "minutes": 14,
+  "limitMinutes": 100,
+  "commits": [
+    "12-11夜の分析: 本番停止70時間・正月の昆布締めがAI引用0/2から2/2・年越しそばに黄金比の問い"
+  ],
+  "exit": 0,
+  "trouble": []
+}
