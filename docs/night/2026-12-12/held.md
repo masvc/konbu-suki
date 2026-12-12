@@ -27,7 +27,7 @@
 ## 入力が無かったもの
 
 - `analysis.md`・`ai-citation.md`・`index-status.md` は無かった（分析枠の異常終了）。
-  index-status はこの枠で `npx tsx scripts/index-status.ts --out docs/night/2026-12-12` を回したが、
-  15分以上たっても出力が無く（CPU 時間もほぼ増えず、API の応答待ちで止まっている様子）、index-status.md は
-  できなかった。そのため「クロール済み - 未登録」は前夜（12-11）の kizami・toshikoshi・nanakusa の3本のまま扱った。
-  3本とも 12-12 までに直し済みで、本番が 12-09 から止まっているため、直しが Google に届いていない
+  index-status はこの枠で `npx tsx scripts/index-status.ts --out docs/night/2026-12-12` を回した。
+  15分以上かかったが最後まで終わり、index-status.md ができた（登録 42/57）。
+  「クロール済み - 未登録」は kizami・toshikoshi・nanakusa の3本で、最終クロールは3本とも 12-03 のまま（8夜同じ）。
+  3本とも 12-12 までに直し済みだが、本番が 12-09 から止まっているため、直しが Google に届いていない。今夜は重ねて直さない
