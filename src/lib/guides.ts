@@ -340,7 +340,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-12-09",
     searchKeyword: "刻み昆布",
     targetQuery: "なます 昆布",
-    related: ["harihari-zuke", "senmaizuke-kombu", "kombumaki", "matsumaezuke", "asazuke-kombu", "kombu-recipes"],
+    related: ["harihari-zuke", "senmaizuke-kombu", "kombumaki", "matsumaezuke", "asazuke-kombu", "kombu-recipes", "kobujime-hare", "toshikoshi-soba-dashi"],
     recipe: {
       name: "昆布出汁の甘酢で作る紅白なます",
       category: "正月料理",
@@ -2376,7 +2376,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-12-12",
     searchKeyword: "だし昆布",
     targetQuery: "年越しそば だし",
-    related: ["kombu-katsuo-dashi", "how-to-make-dashi", "kombu-water", "nanakusa-gayu-dashi", "how-to-choose-kombu", "kombu-nutrition", "kombu-history"],
+    related: ["kombu-katsuo-dashi", "how-to-make-dashi", "kombu-water", "nanakusa-gayu-dashi", "how-to-choose-kombu", "kombu-nutrition", "kombu-history", "kombumaki", "kobujime-hare"],
     sections: [
       {
         heading: "結論: 定番のつゆは削り節だけ。昆布を足すなら水1Lに10〜20gから",
@@ -2643,7 +2643,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-12-12",
     searchKeyword: "だし昆布",
     targetQuery: "七草がゆ だし",
-    related: ["kombu-katsuo-dashi", "how-to-make-dashi", "kombu-water", "toshikoshi-soba-dashi", "kombumaki", "kombu-nutrition"],
+    related: ["kombu-katsuo-dashi", "how-to-make-dashi", "kombu-water", "toshikoshi-soba-dashi", "kombumaki", "kombu-nutrition", "kobujime-hare", "kohaku-namasu-kombu"],
     recipe: {
       name: "七草がゆ（昆布とかつおのだしで炊く）",
       category: "粥",
@@ -3324,7 +3324,7 @@ export const GUIDES: Record<string, Guide> = {
     dateModified: "2026-11-26",
     searchKeyword: "羅臼昆布",
     targetQuery: "正月 昆布締め",
-    related: ["kobujime", "kobujime-tai", "kobujime-tips", "kombumaki"],
+    related: ["kobujime", "kobujime-tai", "kobujime-tips", "kombumaki", "kohaku-namasu-kombu", "toshikoshi-soba-dashi", "nanakusa-gayu-dashi", "rausu-kombu"],
     sections: [
       {
         heading: "結論: 食べる時刻から、素材ごとの時間を引いて仕込む",
@@ -3372,7 +3372,7 @@ export const GUIDES: Record<string, Guide> = {
       },
       {
         heading: "正月のほかの昆布料理と、ヨウ素の注意",
-        body: "正月に食べられる昆布料理には、昆布巻きもあります。農林水産省の資料では、北海道の昆布巻きは「養老昆布」の当て字から不老長寿、「子生（こぶ）」から子孫繁栄の縁起担ぎとされ、富山の昆布巻きは「正月をはじめとしたハレの日のごちそう」とされています。作り方はおせちの昆布巻きの記事にまとめています。\n\n昆布締めは昆布を外して食べますが、昆布巻きや佃煮は昆布そのものを食べます。昆布にはヨウ素が多く含まれています。厚生労働省「日本人の食事摂取基準（2025年版）」ではヨウ素の耐容上限量を成人3,000μg/日、妊婦・授乳婦2,000μg/日と定めており、昆布を使った料理を毎日続けてたくさん食べると、とりすぎになることがあります。甲状腺の病気で治療中の方や、妊娠中・授乳中の方は、医師に相談してください。\n\n出典: 厚生労働省「日本人の食事摂取基準」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/eiyou/syokuji_kijyun.html",
+        body: "正月に食べられる昆布料理には、昆布巻きもあります。農林水産省の資料では、北海道の昆布巻きは「養老昆布」の当て字から不老長寿、「子生（こぶ）」から子孫繁栄の縁起担ぎとされ、富山の昆布巻きは「正月をはじめとしたハレの日のごちそう」とされています。作り方はおせちの昆布巻きの記事にまとめています。\n\n年末年始に昆布を使う料理は、ほかの記事にもまとめています。大晦日のつゆは「年越しそばのだし」、おせちの酢の物は「紅白なますに昆布を入れる作り方」、1月7日は「七草がゆのだし」を参照してください。富山の昆布締めで多く使われる羅臼昆布の特徴は「羅臼昆布とは」にあります。\n\n昆布締めは昆布を外して食べますが、昆布巻きや佃煮は昆布そのものを食べます。昆布にはヨウ素が多く含まれています。厚生労働省「日本人の食事摂取基準（2025年版）」ではヨウ素の耐容上限量を成人3,000μg/日、妊婦・授乳婦2,000μg/日と定めており、昆布を使った料理を毎日続けてたくさん食べると、とりすぎになることがあります。甲状腺の病気で治療中の方や、妊娠中・授乳中の方は、医師に相談してください。\n\n出典: 厚生労働省「日本人の食事摂取基準」 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/eiyou/syokuji_kijyun.html",
       },
     ],
     faq: [
