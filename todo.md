@@ -141,8 +141,21 @@
         いない操作は黙って拒否される。DB書き込み・`.env` 読み取り・force push は deny
       - **登録はまだしていない。** `npx tsx scripts/install-launchd.ts --install`
         を実行すると夜間ジョブが入る
-- [ ] Slack 通知の実運用。webhook は動作確認済みだが、`.env` に
-      `SLACK_OPS_WEBHOOK_URL` を入れるまで通知は飛ばない
+- [x] Slack 通知の実運用（2026-12-13 稼働を確認）
+      - SSM に入っている `.env` が古いままなら `npm run env:push --yes` で上げ直す
+- [ ] **本番 Amplify の反映停止（job 449 が最後の成功。12-08 23:24 の job 450 から全部 FAILED）**
+      - 原因: Amplify が SSH（デプロイキー）で clone する設定のまま、GitHub 側の
+        デプロイキーが無くなっていた。ログは `Permission denied (publickey)`
+      - 直し方: Amplify を GitHub App 接続（chosuisou と同じ TOKEN 方式）に切り替える。
+        コンソールの「リポジトリを再接続」か
+        `aws amplify update-app --app-id d36m7ufdpelzgy --access-token <GitHub トークン>`。
+        その後 `aws amplify start-job --app-id d36m7ufdpelzgy --branch-name main --job-type RELEASE`
+      - 反映後に確認: kombu-processed-foods・matsumaezuke・kombu-comparison・
+        toshikoshi-soba-dashi・senmaizuke-kombu が 200 か。その後 URL 検査
+- [x] 12-12 23:00 の分析枠の exit 1（2026-12-13 調査）
+      - 原因は Claude の週の利用上限（12-16 23:00 に戻る）。コードの不具合ではない
+      - `night-run.ts` が上限の一文を拾って、報告に「利用上限で止まった」と出すようにした
+      - 夜間ジョブは 12-13 に全部止めた。復帰はしていない
 
 ## コード整理（急がない）
 - [ ] `as any` が3箇所残っている（add-product / fetch-missing-images /

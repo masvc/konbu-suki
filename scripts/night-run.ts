@@ -241,11 +241,20 @@ async function main() {
       {
         cwd: PROJECT_ROOT,
         env: buildEnv(claudePath),
-        stdio: "inherit",
+        // stdout は受け取って理由の判定に使い、そのまま launchd のログにも流す
+        stdio: ["inherit", "pipe", "inherit"],
+        encoding: "utf8",
+        maxBuffer: 64 * 1024 * 1024,
         timeout: limitMinutes * 60 * 1000,
         killSignal: "SIGTERM",
       }
     );
+    const claudeOut = res.stdout ?? "";
+    process.stdout.write(claudeOut);
+    // 利用上限に当たると claude は exit 1 で落ち、出力に上限の一文だけが残る（2026-12-12 夜）
+    const limitLine = claudeOut
+      .split("\n")
+      .find((l) => /hit your .*limit/i.test(l));
 
     const subjects = newCommitSubjects(before);
     const minutes = Math.round((Date.now() - startedAt.getTime()) / 60000);
@@ -254,6 +263,8 @@ async function main() {
       trouble.push(`・${limitMinutes}分で打ち切った`);
     } else if (res.error) {
       trouble.push(`・起動できなかった: ${res.error.message}`);
+    } else if (res.status !== 0 && limitLine) {
+      trouble.push(`・Claude の利用上限で止まった: ${limitLine.trim()}`);
     } else if (res.status !== 0) {
       trouble.push(`・claude が異常終了（exit ${res.status}）`);
     }
