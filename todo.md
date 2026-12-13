@@ -7,6 +7,14 @@
 
 ## 直近TODO（2026-11-08 更新）
 
+### 古い konbu-suki-db を消す（2026-12-16 以降）
+- [ ] 2026-12-13 に DB を `peaky-db` の `konbusuki` に移した（下の「技術スタック / インフラ」）。古い `konbu-suki-db` は残してある
+- [ ] 2026-12-16 以降に：`konbu-suki-db` に接続がないこと（CloudWatch の DatabaseConnections が 0 のまま）と、
+      本番（トップ・記事・こんぶBOX の登録）が正常なことを確かめる
+- [ ] 確かめられたら、最終スナップショットを取ってから削除する：
+      `aws rds delete-db-instance --db-instance-identifier konbu-suki-db --final-db-snapshot-identifier konbu-suki-db-final-<日付>`。
+      確かめられなければ消さない。消すと月約 23 ドル減る
+
 ### こんぶBOX公開（あと3ステップ）
 - [ ] **Stripe本人確認**: ダッシュボード → アカウントのステータス → 免許証アップロード
 - [ ] **Stripeで一回払い4,980円の価格を新規作成**（既存の月額990円 `price_1UZWitBTBrTCkCeqbX8rqU1C` はアーカイブ）
@@ -217,7 +225,16 @@
 - Next.js 16 + Tailwind CSS v4 + Prisma 7 + PostgreSQL
 - デプロイ: AWS Amplify（GitHub masvc/konbu-suki 連携、push時自動デプロイ）
   - App ID `d36m7ufdpelzgy` / ブランチ `main` / `amplify.yml`
-- DB: AWS RDS `konbu-suki-db`（PostgreSQL, db.t4g.micro, 20GB, Multi-AZ なし）
+- DB: AWS RDS `peaky-db` の中のデータベース `konbusuki`（PostgreSQL 16, db.t4g.micro。2026-12-13 に引っ越した）
+  - 専用ユーザー `konbusuki`。権限は自分のデータベースだけ（peaky には入れない）。同時接続の上限 40（`ALTER ROLE ... CONNECTION LIMIT`）
+  - 接続文字列は SSM `/konbu-suki/database-url` と `/konbu-suki/env` の DATABASE_URL、Amplify の環境変数 DATABASE_URL
+  - **手元の `.env` は古い接続先（konbu-suki-db）のまま。** 次に使うときに `npm run env:pull` で取り直す
+  - 引っ越し前のスナップショット：`konbu-suki-db-before-konbu-merge-20261213`・`peaky-db-before-konbu-merge-20261213`
+  - 戻し方：Amplify の DATABASE_URL を古い値に戻して再デプロイ（古い値は SSM `/konbu-suki/env` の版 5 にある：
+    `aws ssm get-parameter --name /konbu-suki/env:5 --with-decryption`）。SSM の `/konbu-suki/env` も版 5 の中身で上げ直す。
+    古い `konbu-suki-db` は消すまで残っている（消したあとは上のスナップショットから戻す）
+  - 引っ越しの手順メモ：pg_dump 19（Homebrew の libpq）で取ったダンプは 16 に入れるとき `SET transaction_timeout` で落ちる。
+    `pg_restore -f -` で SQL にして、その行を除いてから psql に流した
 - DNS: Route 53 ホストゾーン `konbu-suki.com`（apex と www を CloudFront へ）
 - AWS CLI: アカウント `903036621317` / IAM `masato-cli` / `ap-northeast-1`
 - 画像: Amazon Creators API + Gemini生成 + sharp最適化

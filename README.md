@@ -7,6 +7,9 @@
 
 - Next.js + Tailwind CSS v4
 - Prisma + PostgreSQL (AWS RDS) / アダプタは `@prisma/adapter-pg`
+  - DB は 2026-12-13 から `peaky-db` の中のデータベース `konbusuki`（専用ユーザー）。
+    以前の `konbu-suki-db` から移した。手元の `.env` が古いままなら `npm run env:pull` で取り直す。
+    構成・戻し方・スナップショット名は [todo.md](todo.md) の「技術スタック / インフラ」
 - デプロイ: AWS Amplify（GitHub連携で自動デプロイ、`amplify.yml`）
 
 ## 別のPCで立ち上げる
