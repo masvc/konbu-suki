@@ -143,15 +143,15 @@
         を実行すると夜間ジョブが入る
 - [x] Slack 通知の実運用（2026-12-13 稼働を確認）
       - SSM に入っている `.env` が古いままなら `npm run env:push --yes` で上げ直す
-- [ ] **本番 Amplify の反映停止（job 449 が最後の成功。12-08 23:24 の job 450 から全部 FAILED）**
+- [x] **本番 Amplify の反映停止（job 449 が最後の成功。12-08 23:24 の job 450 から全部 FAILED）**
       - 原因: Amplify が SSH（デプロイキー）で clone する設定のまま、GitHub 側の
         デプロイキーが無くなっていた。ログは `Permission denied (publickey)`
-      - 直し方: Amplify を GitHub App 接続（chosuisou と同じ TOKEN 方式）に切り替える。
-        コンソールの「リポジトリを再接続」か
-        `aws amplify update-app --app-id d36m7ufdpelzgy --access-token <GitHub トークン>`。
-        その後 `aws amplify start-job --app-id d36m7ufdpelzgy --branch-name main --job-type RELEASE`
-      - 反映後に確認: kombu-processed-foods・matsumaezuke・kombu-comparison・
-        toshikoshi-soba-dashi・senmaizuke-kombu が 200 か。その後 URL 検査
+      - 直した（2026-12-13）: コンソールの「GitHub アプリに移行」で GitHub App 接続
+        （TOKEN 方式）に切り替えた。個人トークンは渡していない。job 505 で成功
+      - 確認: kombu-processed-foods・matsumaezuke・kombu-comparison・
+        toshikoshi-soba-dashi・senmaizuke-kombu・sujime-kombu が本番で 200。
+        kombu-katsuo-dashi に 12-13 の直し（昆布つゆ）が出ている
+- [ ] 上の記事の URL 検査（Search Console、人の手で）
 - [x] 12-12 23:00 の分析枠の exit 1（2026-12-13 調査）
       - 原因は Claude の週の利用上限（12-16 23:00 に戻る）。コードの不具合ではない
       - `night-run.ts` が上限の一文を拾って、報告に「利用上限で止まった」と出すようにした
