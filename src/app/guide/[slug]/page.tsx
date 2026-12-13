@@ -16,6 +16,22 @@ import { collectReferences } from "@/lib/guide-references";
 
 export const revalidate = 86400;
 
+/**
+ * 本文の `**…**` を太字にする。本文は素の文字列なので、そのまま出すと
+ * 記号が画面に残る（2026-12-13 に kombu-processed-foods で見つかった）。
+ */
+function renderBody(body: string) {
+  return body.split(/\*\*([\s\S]+?)\*\*/g).map((part, i) =>
+    i % 2 === 1 ? (
+      <strong key={i} className="font-bold text-gray-900">
+        {part}
+      </strong>
+    ) : (
+      part
+    )
+  );
+}
+
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -205,7 +221,7 @@ export default async function GuidePage({ params }: Props) {
           {guide.sections.map((section, i) => (
             <section key={i} id={`section-${i}`}>
               <h2 className="text-base sm:text-lg font-bold text-gray-900 mb-3 border-l-4 border-[#52b788] pl-3">{section.heading}</h2>
-              <div className="text-sm text-gray-700 leading-relaxed whitespace-pre-line">{section.body}</div>
+              <div className="text-sm text-gray-700 leading-relaxed whitespace-pre-line">{renderBody(section.body)}</div>
               {section.table && (
                 <div className="mt-4 overflow-x-auto">
                   <table className="w-full border-collapse text-sm">
